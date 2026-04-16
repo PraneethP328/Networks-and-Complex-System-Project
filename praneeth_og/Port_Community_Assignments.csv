@@ -1,0 +1,945 @@
+Port,Community
+"Finland, Kotka",0
+"Algeria, Algiers",0
+"Algeria, Annaba",0
+"Algeria, Bejaia",0
+"Algeria, Ghazaouet",0
+"Algeria, Mostaganem",0
+"Algeria, Oran",0
+"Algeria, Skikda",0
+"American Samoa, Pago Pago",0
+"Angola, Cabinda",0
+"Angola, Lobito",0
+"Angola, Luanda",0
+"Angola, Malongo",0
+"Angola, Namibe",0
+"Angola, Soyo",0
+"Anguilla, Anguilla",0
+"Antigua and Barbuda, St John's (AG)",0
+"Argentina, Bahia Blanca",0
+"Somalia, Kismayu",0
+"Argentina, Puerto Madryn",0
+"Argentina, Rosario",0
+"Argentina, Ushuaia",0
+"Argentina, Zarate",0
+"Aruba, Barcadera",0
+"Aruba, Oranjestad",0
+"Somalia, Mogadiscio",0
+"Australia, Bell Bay",0
+"South Africa, East London",0
+"Australia, Burnie",0
+"Australia, Cairns",0
+"Australia, Dampier",0
+"Australia, Darwin",0
+"Australia, Devonport",0
+"South Africa, Richards Bay",0
+"Australia, Geelong",0
+"Spain, Alicante",0
+"Australia, Newcastle",0
+"Australia, Port Botany",0
+"Australia, Port Hedland",0
+"Australia, Port Kembla",0
+"Spain, Almeria",0
+"Australia, Townsville",0
+"Australia, Weipa",0
+"Spain, Cadiz",0
+"Bahamas, Nassau",0
+"Bahrain, Bahrain",0
+"Spain, Cartagena (ES)",0
+"Bangladesh, Mongla",0
+"Barbados, Bridgetown",0
+"Belgium, Antwerp",0
+"Belgium, Ghent",0
+"Spain, Ferrol",0
+"Belize, Belize City",0
+"Belize, Big Creek",0
+"Spain, Gijon",0
+"Bermuda, Hamilton (BM)",0
+"Bonaire, Sint Eustatius and Saba, Kralendijk",0
+"Brazil, Fortaleza",0
+"Brazil, Imbituba",0
+"Spain, Huelva",0
+"Spain, Malaga",0
+"Brazil, Macapa",0
+"Brazil, Manaus",0
+"Brazil, Natal",0
+"Spain, Marin",0
+"Spain, Melilla",0
+"Brazil, Pecem",0
+"Spain, Puerto Del Rosario",0
+"Spain, Sagunto",0
+"Spain, Santa Cruz de la Palma",0
+"Spain, Santander",0
+"Brazil, Sao Luis",0
+"Spain, Seville",0
+"Spain, Valencia",0
+"Brazil, Vila do Conde",0
+"Brazil, Vitoria",0
+"British Virgin Islands, Tortola",0
+"British Virgin Islands, Virgin Gorda",0
+"Brunei Darussalam, Muara",0
+"Bulgaria, Bourgas",0
+"Bulgaria, Varna",0
+"Cabo Verde, Mindelo",0
+"Cabo Verde, Palmeira",0
+"Cabo Verde, Porto Praia",0
+"Cabo Verde, Sal Rei",0
+"Cambodia, Sihanoukville",0
+"Cameroon, Douala",0
+"Cameroon, Kribi",0
+"Canada, Argentia",0
+"Canada, Corner Brook",0
+"Spain, Villagarcia",0
+"Sri Lanka, Colombo",0
+"Canada, New Westminster",0
+"Sudan, Port Sudan",0
+"Canada, Saint John",0
+"Canada, Squamish",0
+"Canada, St John's (CA)",0
+"Canada, Toronto",0
+"Suriname, Paramaribo",0
+"Cayman Islands, George Town",0
+"Chile, Antofagasta",0
+"Chile, Arica",0
+"Sweden, Ahus",0
+"Sweden, Gavle",0
+"Chile, Lirquen",0
+"Sweden, Halmstad",0
+"Chile, Punta Arenas",0
+"Sweden, Helsinborg",0
+"Chile, San Vicente",0
+"Chile, Valparaiso",0
+"China, Caodeidian",0
+"Sweden, Karlstad",0
+"Sweden, Norrkoping",0
+"China, Dafeng",0
+"China, Dalian",0
+"China, Dandon",0
+"China, Dongguan",0
+"Sweden, Oskarshamn",0
+"Norway, Hitra",0
+"Sweden, Oxelosund",0
+"China, Hong Kong SAR, Hong Kong",0
+"Sweden, Pitea",0
+"China, Huizhou",0
+"Sweden, Sodertalje",0
+"Sweden, Stockholm",0
+"China, Jingtang",0
+"Sweden, Sundsvall",0
+"China, Jiujiang",0
+"Sweden, Umea",0
+"Sweden, Varberg",0
+"China, Nansha",0
+"Sweden, Vasteras",0
+"China, Ningbo",0
+"China, Qingdao",0
+"Syrian Arab Republic, Latakia",0
+"Syrian Arab Republic, Tartous",0
+"Thailand, Phuket",0
+"China, Shanghai",0
+"Thailand, Sahathai",0
+"China, Shekou",0
+"China, Shenzhen",0
+"China, Shidao",0
+"Thailand, Songkhla",0
+"China, Taiwan Province of, Kaohsiung",0
+"Thailand, Sriracha",0
+"Timor-Leste, Dili",0
+"Tonga, Nukualofa",0
+"Tonga, Vavau",0
+"China, Weifang",0
+"Trinidad and Tobago, Point Lisas",0
+"Trinidad and Tobago, Port of Spain",0
+"China, Wiehai",0
+"China, Wuhan",0
+"China, Xiamen",0
+"China, Xingang",0
+"Tunisia, Bizerta",0
+"Tunisia, Rades",0
+"China, Yantian",0
+"Tunisia, Sfax",0
+"Tunisia, Sousse",0
+"Tunisia, Tunis",0
+"Turkiye, Antalya",0
+"Turkiye, Bandirma",0
+"Christmas Island, Flying Fish Cove",0
+"Turkiye, Derince",0
+"Turkiye, Diliskelesi",0
+"Turkiye, Eregli",0
+"Colombia, Leticia",0
+"Colombia, Puerto Bolivar (CO)",0
+"Colombia, San Andres",0
+"Turkiye, Haydarpasa",0
+"Colombia, Tolu",0
+"Turkiye, Kumport",0
+"Comoros, Moroni",0
+"Comoros, Mutsamudu",0
+"Turkiye, Mardas",0
+"Cook Islands, Aitutaki",0
+"Cook Islands, Rarotonga",0
+"Costa Rica, Caldera",0
+"Turkiye, Marport",0
+"Turkiye, Nemruth Bay",0
+"Turkiye, Samsun",0
+"Cote d'Ivoire, San Pedro (CI)",0
+"Croatia, Ploce",0
+"Turkiye, Trabzon",0
+"Croatia, Split",0
+"Cuba, Mariel",0
+"Cuba, Moa",0
+"Cuba, Santiago",0
+"Curacao, Willemstad",0
+"Turkiye, Yarimca",0
+"Dem. Rep. of the Congo, Banana",0
+"Dem. Rep. of the Congo, Boma",0
+"Dem. Rep. of the Congo, Matadi",0
+"Denmark, Aalborg",0
+"Turkiye, Yilport",0
+"Denmark, Copenhagen",0
+"Denmark, Esbjerg",0
+"Denmark, Fredericia",0
+"Denmark, Grenaa",0
+"Denmark, Hundested",0
+"Denmark, Kalundborg",0
+"Denmark, Skagen",0
+"Turks and Caicos Islands, Grand Turk",0
+"Dominica, Roseau",0
+"Tuvalu, Port Funafuti",0
+"Dominican Republic, Manzanillo (DO)",0
+"Dominican Republic, Puerto Plata",0
+"Ukraine, Chornomorsk",0
+"Ukraine, Yuzhny",0
+"Ecuador, Manta",0
+"Ecuador, Posorja",0
+"Ecuador, Puerto Bolivar (EC)",0
+"United Arab Emirates, Abu Dhabi",0
+"United Arab Emirates, Ajman",0
+"Egypt, El Dekheila",0
+"United Arab Emirates, Ruwais",0
+"United Arab Emirates, Umm al Qaiwain",0
+"El Salvador, Acajutla",0
+"El Salvador, San Salvador",0
+"Equatorial Guinea, Bata",0
+"Equatorial Guinea, Malabo",0
+"Eritrea, Massawa",0
+"Estonia, Kunda",0
+"Estonia, Muuga",0
+"Estonia, Paldiski",0
+"Estonia, Tallinn",0
+"Faroe Islands, Kollafjordur",0
+"Faroe Islands, Torshavn",0
+"Fiji, Lautoka",0
+"Fiji, Suva",0
+"Finland, Hamina",0
+"Finland, Hanko",0
+"Finland, Helsinki",0
+"Finland, Kemi",0
+"Finland, Kokkola (Karleby)",0
+"United Kingdom, Aberdeen",0
+"Finland, Oulu",0
+"Finland, Pietarsaari (Jakobstad)",0
+"Finland, Pori (Bjorneborg)",0
+"Finland, Rauma",0
+"Finland, Tornio",0
+"Finland, Turku",0
+"Finland, Valkom (Valko)",0
+"France, Bassens",0
+"France, Brest",0
+"United Kingdom, Belfast",0
+"United Kingdom, Blyth",0
+"France, La Pallice",0
+"France, La Rochelle",0
+"United Kingdom, Bristol",0
+"United Kingdom, Dagenham",0
+"United Kingdom, Dover",0
+"France, Port Vendres",0
+"France, Radicatel",0
+"France, Rouen",0
+"France, Sete",0
+"French Guiana, Degrad des Cannes",0
+"French Polynesia, Bora Bora",0
+"French Polynesia, Papeete",0
+"Gabon, Libreville",0
+"Gabon, Port Gentil",0
+"Gambia, Banjul",0
+"Georgia, Batumi",0
+"Georgia, Poti",0
+"Germany, Brake",0
+"Germany, Bremen",0
+"United Kingdom, Fowey",0
+"Germany, Cuxhaven",0
+"Germany, Emden",0
+"Germany, Hamburg",0
+"Germany, Kiel",0
+"Germany, Lubeck",0
+"Germany, Rostock",0
+"Germany, Travemunde",0
+"United Kingdom, Grangemouth",0
+"Ghana, Takoradi",0
+"United Kingdom, Poole",0
+"Gibraltar, Gibraltar",0
+"Greece, Heraklion",0
+"United Kingdom, Portsmouth (GB)",0
+"United Kingdom, Scrabster",0
+"Greece, Volos",0
+"Greenland, Nuuk",0
+"Greenland, Sisimiut",0
+"Grenada, St George's",0
+"Guadeloupe, Gustavia",0
+"Guadeloupe, Pointe-a-Pitre",0
+"Guam, Apra",0
+"Guam, Piti",0
+"Guatemala, Puerto Barrios",0
+"United Kingdom, Thamesport",0
+"Guatemala, Santo Tomas de Castilla",0
+"Guinea, Conakry",0
+"Guinea-Bissau, Bissau",0
+"Guyana, Georgetown (GY)",0
+"Haiti, Cap Haitien",0
+"Haiti, Laffiteau",0
+"Haiti, Port-au-Prince",0
+"Honduras, Puerto Castilla",0
+"Honduras, Puerto Cortes",0
+"Honduras, Roatan I",0
+"Honduras, San Lorenzo",0
+"Iceland, Bildudalur",0
+"Iceland, Grundarfjordur, Sanafellness",0
+"Iceland, Reydharfjordur",0
+"Iceland, Reykjavik",0
+"Iceland, Vestmannaeyjar",0
+"United Kingdom, Tyne",0
+"United Republic of Tanzania, Dar es Salaam",0
+"India, Ennore",0
+"India, Haldia",0
+"United Republic of Tanzania, Zanzibar",0
+"India, Kandla",0
+"United States Virgin Islands, St Croix",0
+"United States Virgin Islands, St Thomas",0
+"United States, Anchorage",0
+"India, Mangalore",0
+"India, Mormugao",0
+"India, Mumbai",0
+"United States, Beaumont",0
+"India, New Mangalore",0
+"United States, Brunswick",0
+"India, Paradip",0
+"United States, Camden",0
+"India, Port Blair",0
+"United States, Chester",0
+"United States, Cleveland",0
+"Indonesia, Ambon",0
+"Indonesia, Balikpapan",0
+"Indonesia, Banjarmasin",0
+"Indonesia, Batam Island",0
+"Indonesia, Belawan",0
+"Indonesia, Benete Bay",0
+"Indonesia, Bengkulu",0
+"Indonesia, Benoa",0
+"Indonesia, Bitung",0
+"Indonesia, Gorontalo",0
+"United States, Corpus Christi",0
+"Indonesia, Jayapura",0
+"Indonesia, Kendari",0
+"Indonesia, Kumai",0
+"Indonesia, Kupang",0
+"Indonesia, Luwuk",0
+"Indonesia, Makassar",0
+"Indonesia, Maumere",0
+"Indonesia, Medan",0
+"Indonesia, Merauke",0
+"Indonesia, Padang",0
+"Indonesia, Palembang",0
+"Indonesia, Panjang",0
+"Indonesia, Pantoloan",0
+"Indonesia, Pekanbaru, Sumatra",0
+"Indonesia, Perawang",0
+"Indonesia, Pontianak",0
+"Indonesia, Samarinda",0
+"Indonesia, Semarang",0
+"Indonesia, Sorong",0
+"United States, Dutch Harbour",0
+"Indonesia, Tanjung Pinang",0
+"Indonesia, Tarakan",0
+"Indonesia, Ternate",0
+"Indonesia, Timika",0
+"Indonesia, Tolitoli",0
+"Indonesia, Tual",0
+"Iran (Islamic Republic of), Abadan",0
+"Iran (Islamic Republic of), Asaluyeh",0
+"Iran (Islamic Republic of), Bandar Abbas",0
+"Iran (Islamic Republic of), Bandar Assaluyeh",0
+"Iran (Islamic Republic of), Bandar Imam Khomeini",0
+"Iran (Islamic Republic of), Bushehr",0
+"Iran (Islamic Republic of), Khorramshahr",0
+"Iraq, Abu al Fulus",0
+"Iraq, Basrah",0
+"United States, Eastport",0
+"Ireland, Cork",0
+"Ireland, Dublin",0
+"Ireland, Waterford",0
+"United States, Everett (US-WA)",0
+"United States, Fernandina",0
+"United States, Freeport (US)",0
+"Italy, Bari",0
+"Italy, Cagliari",0
+"Italy, Catania",0
+"United States, Galveston",0
+"United States, Gloucester City",0
+"United States, Gulfport",0
+"United States, Kodiak",0
+"United States, Morehead City",0
+"Italy, Marina di Carrara",0
+"United States, New York/New Jersey",0
+"Italy, Olbia",0
+"Italy, Palermo",0
+"Italy, Pozzuoli",0
+"United States, Panama City",0
+"United States, Port Hueneme",0
+"Italy, Savona",0
+"Italy, Taranto",0
+"Italy, Trapani",0
+"United States, Port Manatee",0
+"United States, Portland (US-ME)",0
+"United States, Portland (US-OR)",0
+"United States, San Diego",0
+"Jamaica, Montego Bay",0
+"Japan, Aburatsu",0
+"Japan, Akita",0
+"Japan, Chiba",0
+"United States, Savannah",0
+"Japan, Hachinoe",0
+"United States, Stockton",0
+"Japan, Hibikishinko",0
+"United States, Vancouver (US)",0
+"Japan, Hitachi",0
+"United States, West Palm Beach",0
+"Japan, Imabari",0
+"Japan, Imari",0
+"Japan, Ishikariwan Shinko",0
+"Japan, Iwakuni",0
+"Japan, Iyomishima",0
+"Japan, Kanazawa",0
+"Japan, Kashima",0
+"United States, Wilmington (US-DE)",0
+"Japan, Kitakyushu/Hibiki",0
+"Uruguay, Punta Pereyra",0
+"Japan, Kochi",0
+"Japan, Kumamoto",0
+"Japan, Maizuru",0
+"Vanuatu, Luganville",0
+"Japan, Miike",0
+"Japan, Mishima, Kawanoe",0
+"Japan, Mitajiri",0
+"Vanuatu, Port Vila",0
+"Vanuatu, Santo",0
+"Japan, Muroran",0
+"Japan, Nagasaki",0
+"Venezuela (Bolivarian Rep. of), El Guamache",0
+"Venezuela (Bolivarian Rep. of), Guanta",0
+"Japan, Naoetsu",0
+"Venezuela (Bolivarian Rep. of), Guaranao Bay",0
+"Japan, Oita",0
+"Japan, Omaezaki",0
+"Japan, Onahama",0
+"Venezuela (Bolivarian Rep. of), La Guaira",0
+"Japan, Otake",0
+"Japan, Otaru",0
+"Japan, Sakai",0
+"Japan, Sakaiminato",0
+"Japan, Sakata",0
+"Japan, Senboku",0
+"Venezuela (Bolivarian Rep. of), Maracaibo",0
+"Venezuela (Bolivarian Rep. of), Palua",0
+"Venezuela (Bolivarian Rep. of), Puerto Cabello",0
+"Japan, Takamatsu",0
+"Japan, Tokushima",0
+"Venezuela (Bolivarian Rep. of), Puerto Sucre",0
+"Japan, Tokyo",0
+"Viet Nam, Chu Lai",0
+"Japan, Toyama Shinko",0
+"Japan, Toyohashi",0
+"Japan, Tsuruga",0
+"Japan, Ube",0
+"Japan, Wakayama",0
+"Japan, Yatsushiro",0
+"Viet Nam, Nghi Son",0
+"Japan, Yokohama",0
+"Yemen, Aden",0
+"Kenya, Mombasa",0
+"Kiribati, Betio",0
+"Kuwait, Shuaiba",0
+"Kuwait, Shuwaikh",0
+"Latvia, Riga",0
+"Yemen, Mukalla",0
+"Turkiye, Limas",0
+"Liberia, Monrovia",0
+"Libya, Benghazi",0
+"Libya, Khoms",0
+"Libya, Marsa el Brega",0
+"Libya, Misurata",0
+"Libya, Tripoli (LY)",0
+"Lithuania, Klaipeda",0
+"Madagascar, Antsiranana",0
+"Madagascar, Ehoala",0
+"Madagascar, Mahajanga",0
+"Madagascar, Nosy Be",0
+"Madagascar, Toamasina",0
+"Madagascar, Toliary",0
+"Malaysia, Kuching",0
+"Malaysia, Labuan",0
+"Malaysia, Port Klang",0
+"Malaysia, Sandakan",0
+"Malaysia, Sibu",0
+"Malaysia, Tanjung Pelepas",0
+"Malaysia, Tawau",0
+"Maldives, Male",0
+"Marshall Islands, Kwajalein",0
+"Marshall Islands, Majuro",0
+"Martinique, Fort de France",0
+"Mauritania, Nouadhibou",0
+"Mauritania, Nouakchott",0
+"Mauritius, Port Mathurin",0
+"Mayotte, Longoni",0
+"Mexico, Coatzacoalcos",0
+"Mexico, Guaymas",0
+"Mexico, Mazatlan",0
+"Mexico, Puerto Chiapas",0
+"Mexico, Puerto Morelos",0
+"Mexico, Santa Rosalia",0
+"Mexico, Tampico",0
+"Mexico, Tuxpan",0
+"Micronesia (Federated States of), Kosrae",0
+"Micronesia (Federated States of), Pohnpei",0
+"Micronesia (Federated States of), Truk",0
+"Micronesia (Federated States of), Yap",0
+"Montenegro, Bar",0
+"Montserrat, Plymouth (MS)",0
+"Morocco, Agadir",0
+"Morocco, Nador",0
+"Mozambique, Beira",0
+"Mozambique, Maputo",0
+"Mozambique, Nacala",0
+"Mozambique, Palma (MZ)",0
+"Mozambique, Pemba",0
+"Mozambique, Quelimane",0
+"Myanmar, Rangoon",0
+"Myanmar, Thilawa",0
+"Namibia, Luderitz",0
+"Namibia, Walvis Bay",0
+"Netherlands (Kingdom of the), Amsterdam",0
+"Netherlands (Kingdom of the), Botlek",0
+"Netherlands (Kingdom of the), Ijmuiden",0
+"Netherlands (Kingdom of the), Rotterdam",0
+"Netherlands (Kingdom of the), Terneuzen",0
+"New Caledonia, Noumea",0
+"New Caledonia, Prony",0
+"New Zealand, Bluff Harbour",0
+"New Zealand, Lyttelton",0
+"New Zealand, Marsden Point",0
+"New Zealand, Nelson",0
+"New Zealand, Port Chalmers",0
+"New Zealand, Timaru",0
+"New Zealand, Wellington",0
+"Nicaragua, Corinto",0
+"Nicaragua, Rama (Arlen Siu)",0
+"Nigeria, Apapa",0
+"Nigeria, Calabar",0
+"Nigeria, Lagos",0
+"Nigeria, Lekki",0
+"Nigeria, Onne",0
+"Nigeria, Port Harcourt",0
+"Nigeria, Tin Can Island",0
+"Niue, Alofi",0
+"Norfolk Island, Norfolk I",0
+"Northern Mariana Islands, Saipan Island",0
+"Norway, Aalesund",0
+"Norway, Ardalstangen",0
+"Norway, Averoy",0
+"Norway, Bergen",0
+"Norway, Bodo",0
+"Norway, Brevik",0
+"Norway, Drammen",0
+"Norway, Egersund",0
+"Norway, Floro",0
+"Norway, Fredrikstad",0
+"Norway, Fusa",0
+"Norway, Gjemnes",0
+"Norway, Glomfjord",0
+"Norway, Haavik",0
+"Norway, Hammerfest",0
+"Norway, Harstad",0
+"Norway, Haugesund",0
+"Norway, Hoyanger",0
+"Norway, Ikornnes",0
+"Norway, Kristiansand",0
+"Norway, Kvinesdal",0
+"Norway, Larvik",0
+"Norway, Maaloy",0
+"Norway, Molde",0
+"Norway, Mosjoen",0
+"Norway, Moss",0
+"Norway, Odda",0
+"Norway, Orkanger",0
+"Norway, Oslo",0
+"Norway, Rorvik",0
+"Norway, Salten",0
+"Norway, Sauda",0
+"Norway, Stavanger",0
+"Norway, Stokmarknes",0
+"Norway, Stord",0
+"Norway, Sunndalsora",0
+"Norway, Svelgen",0
+"Norway, Svolvaer",0
+"Norway, Tananger",0
+"Norway, Tromso",0
+"Norway, Trondheim",0
+"Oman, Duqm",0
+"Pakistan, Gwadar",0
+"Palau, Koror",0
+"Panama, Almirante",0
+"Panama, Coco Solo",0
+"Panama, Panama",0
+"Papua New Guinea, Alotau",0
+"Papua New Guinea, Buka",0
+"Papua New Guinea, Kimbe",0
+"Papua New Guinea, Lae",0
+"Papua New Guinea, Lihir Is",0
+"Papua New Guinea, Madang",0
+"Papua New Guinea, Motukea Island",0
+"Papua New Guinea, Oro Bay",0
+"Papua New Guinea, Port Moresby",0
+"Papua New Guinea, Rabaul",0
+"Papua New Guinea, Wewak",0
+"Paraguay, Asuncion",0
+"Peru, Ilo",0
+"Peru, Iquitos",0
+"Peru, Matarani",0
+"Peru, Pisco",0
+"Philippines, Bacolod",0
+"Philippines, Batangas",0
+"Philippines, Cagayan de Oro",0
+"Philippines, Cebu",0
+"Philippines, Cotabato",0
+"Philippines, Dadiangas",0
+"Philippines, Davao",0
+"Philippines, Dumaguete",0
+"Philippines, Iloilo",0
+"Philippines, Mindanao Terminal",0
+"Philippines, Nasipit",0
+"Philippines, Ozamiz",0
+"Philippines, Polloc",0
+"Philippines, Puerto Princesa",0
+"Philippines, Roxas",0
+"Philippines, Subic Bay",0
+"Philippines, Surigao",0
+"Philippines, Tagbilaran",0
+"Philippines, Zamboanga",0
+"Poland, Swinoujscie",0
+"Poland, Szczecin",0
+"Portugal, Canical",0
+"Portugal, Figueira da Foz",0
+"Portugal, Flores",0
+"Portugal, Horta",0
+"Portugal, Pico",0
+"Portugal, Ponta Delgada",0
+"Portugal, Porto Santo",0
+"Portugal, Praia da Graciosa",0
+"Portugal, Praia da Vitoria",0
+"Portugal, Setubal",0
+"Portugal, Velas",0
+"Portugal, Vila do Porto",0
+"Puerto Rico, San Juan",0
+"Qatar, Mesaieed",0
+"Republic of Korea, Kunsan (Gunsan)",0
+"Republic of Korea, Kwangyang (Gwangyang)",0
+"Republic of Korea, Mokpo",0
+"Republic of Korea, Pusan",0
+"Republic of Korea, Pyeongaek",0
+"Republic of Moldova, Giurgiulesti",0
+"Reunion, Pointe des Galets",0
+"Russian Federation, Archangel",0
+"Russian Federation, Bronka",0
+"Russian Federation, Dudinka",0
+"Russian Federation, Kaliningrad",0
+"Russian Federation, Korsakov",0
+"Russian Federation, Magadan",0
+"Russian Federation, Petropavlovsk",0
+"Russian Federation, Ust Luga",0
+"Russian Federation, Vostochniy",0
+"Russian Federation, Zarubino",0
+"Saint Kitts and Nevis, Basseterre",0
+"Saint Kitts and Nevis, Charlestown",0
+"Saint Lucia, Port Castries",0
+"Saint Vincent and the Grenadines, Campden Park",0
+"Saint Vincent and the Grenadines, Kingstown",0
+"Samoa, Apia",0
+"Sao Tome and Principe, Sao Tome",0
+"Saudi Arabia, Yanbu",0
+"Seychelles, Port Victoria",0
+"Sierra Leone, Freetown",0
+"Singapore, Singapore",0
+"Sint Maarten (Dutch part), Philipsburg",0
+"Solomon Islands, Honiara",0
+"Solomon Islands, Noro",0
+"Somalia, Berbera",0
+"Somalia, Bossaso",0
+"Argentina, Buenos Aires",1
+"Australia, Adelaide",1
+"Australia, Brisbane",1
+"Australia, Fremantle",1
+"Australia, Melbourne",1
+"Australia, Sydney",1
+"Bahamas, Freeport (BS)",1
+"Bangladesh, Chittagong",1
+"Belgium, Zeebrugge",1
+"Benin, Cotonou",1
+"Brazil, Itajai",1
+"Brazil, Itapoa",1
+"Brazil, Navegantes",1
+"Brazil, Paranagua",1
+"Brazil, Rio de Janeiro",1
+"Brazil, Rio Grande",1
+"Brazil, Salvador",1
+"Brazil, Santos",1
+"Brazil, Sepetiba",1
+"Brazil, Suape",1
+"Canada, Halifax",1
+"Canada, Montreal",1
+"Canada, Prince Rupert",1
+"Canada, Vancouver (CA)",1
+"Chile, Coronel",1
+"Chile, Iquique",1
+"Chile, Puerto Angamos",1
+"Chile, San Antonio (CL)",1
+"China, Changshu",1
+"China, Da chan Bay",1
+"China, Fuqing",1
+"China, Haikou",1
+"China, Huangpu",1
+"China, Humen",1
+"China, Jiangyin",1
+"China, Jinzhou",1
+"China, Lianyungang",1
+"China, Nanjing",1
+"China, Nantong",1
+"China, Qinzhou",1
+"China, Quanzhou",1
+"China, Rizhao",1
+"China, Shantou",1
+"China, Taicang",1
+"China, Taiwan Province of, Keelung",1
+"China, Taiwan Province of, Taichung",1
+"China, Taiwan Province of, Taipei",1
+"China, Tangshan",1
+"China, Weihai",1
+"China, Wenzhou",1
+"China, Yangpu",1
+"China, Yantai",1
+"China, Yingkou",1
+"China, Zhangjiagang",1
+"China, Zhangzhou",1
+"China, Zhanjiang",1
+"China, Zhuhai",1
+"Colombia, Barranquilla",1
+"Colombia, Buenaventura",1
+"Colombia, Cartagena (CO)",1
+"Colombia, Santa Marta",1
+"Colombia, Turbo",1
+"Congo, Pointe Noire",1
+"Costa Rica, Limon",1
+"Costa Rica, Moin",1
+"Cote d'Ivoire, Abidjan",1
+"Croatia, Rijeka",1
+"Cyprus, Limassol",1
+"Denmark, Aarhus",1
+"Djibouti, Djibouti",1
+"Dominican Republic, Caucedo",1
+"Dominican Republic, Rio Haina",1
+"Ecuador, Guayaquil",1
+"Egypt, Alexandria",1
+"Egypt, Damietta",1
+"Egypt, El Sokhna",1
+"Egypt, Port Said",1
+"Turkiye, Izmir",1
+"France, Dunkirk",1
+"France, Fos",1
+"France, Le Havre",1
+"France, Marseilles",1
+"France, Montoir",1
+"Germany, Bremerhaven",1
+"Germany, Wilhelmshaven",1
+"Ghana, Tema",1
+"Greece, Piraeus",1
+"Greece, Thessaloniki",1
+"Guatemala, Puerto Quetzal",1
+"India, Chennai",1
+"India, Cochin",1
+"India, Hazira",1
+"India, Kattupalli",1
+"India, Kolkata (Calcutta)",1
+"India, Krishnapatnam",1
+"India, Mundra",1
+"India, Nhava Sheva",1
+"India, Pipavav",1
+"India, Tuticorin",1
+"India, Visakhapatnam",1
+"Indonesia, Jakarta",1
+"Indonesia, Surabaya",1
+"Iraq, Umm Qasr",1
+"Israel, Ashdod",1
+"Israel, Haifa",1
+"Italy, Ancona",1
+"Italy, Civitavecchia",1
+"Italy, Genoa",1
+"Italy, Gioia Tauro",1
+"Italy, La Spezia",1
+"Italy, Leghorn",1
+"Italy, Naples",1
+"Italy, Ravenna",1
+"Italy, Salerno",1
+"Italy, Trieste",1
+"Italy, Vado Ligure",1
+"Italy, Venice",1
+"Jamaica, Kingston (JM)",1
+"Japan, Fukuyama",1
+"Japan, Hakata",1
+"Japan, Hiroshima",1
+"Japan, Hososhima",1
+"Japan, Kawasaki",1
+"Japan, Kobe",1
+"Japan, Matsuyama",1
+"Japan, Mizushima",1
+"Japan, Moji",1
+"Japan, Nagoya",1
+"Japan, Naha",1
+"Japan, Niigata",1
+"Japan, Osaka",1
+"Japan, Sendai",1
+"Japan, Shibushi",1
+"Japan, Shimizu",1
+"Japan, Tokuyama",1
+"Japan, Tomakomai",1
+"Japan, Yokkaichi",1
+"Jordan, Aqaba",1
+"Lebanon, Beirut",1
+"Turkiye, Izmit Korfezi",1
+"Oman, Sohar",1
+"China, Fuzhou",1
+"Spain, Algeciras",1
+"Qatar, Hamad",1
+"Turkiye, Mersin",1
+"Mexico, Veracruz",1
+"Spain, Arrecife",1
+"Turkiye, Tekirdag",1
+"Spain, Barcelona",1
+"Spain, Bilbao",1
+"Republic of Korea, Daesan/Seosan",1
+"Republic of Korea, Incheon",1
+"Spain, Castellon",1
+"Pakistan, Karachi",1
+"Ukraine, Odessa",1
+"Pakistan, Port Qasim",1
+"New Zealand, Napier",1
+"Spain, Las Palmas",1
+"United Arab Emirates, Jebel Ali",1
+"United Arab Emirates, Khalifa",1
+"United Arab Emirates, Khor Fakkan",1
+"Republic of Korea, Pohang",1
+"United Arab Emirates, Sharjah",1
+"Malaysia, Kota Kinabalu",1
+"Panama, Balboa",1
+"Republic of Korea, Pyongtaek",1
+"Republic of Korea, Ulsan",1
+"Mexico, Ensenada",1
+"Spain, Santa Cruz de Tenerife",1
+"Philippines, Manila",1
+"United Kingdom, Felixstowe",1
+"Romania, Constantza",1
+"Spain, Tarragona",1
+"United Kingdom, Greenock",1
+"United Kingdom, Hull",1
+"United Kingdom, Immingham",1
+"United Kingdom, Liverpool (GB)",1
+"United Kingdom, London Gateway",1
+"Panama, Colon",1
+"Spain, Vigo",1
+"Panama, Cristobal",1
+"United Kingdom, Southampton",1
+"United Kingdom, Tees",1
+"Panama, Manzanillo (PA)",1
+"United Kingdom, Tilbury",1
+"New Zealand, Tauranga",1
+"Panama, Rodman",1
+"Malaysia, Pasir Gudang",1
+"Russian Federation, Novorossijsk",1
+"Sweden, Gothenburg",1
+"Mexico, Lazaro Cardenas",1
+"United States, Baltimore",1
+"Russian Federation, St Petersburg",1
+"United States, Boston (US)",1
+"Mexico, Manzanillo (MX)",1
+"Russian Federation, Vladivostok",1
+"United States, Charleston",1
+"Malaysia, Penang",1
+"Mexico, Progreso",1
+"Poland, Gdansk",1
+"Poland, Gdynia",1
+"Morocco, Casablanca",1
+"Netherlands (Kingdom of the), Moerdijk",1
+"Malaysia, Kuantan",1
+"Morocco, Tanger Med",1
+"Netherlands (Kingdom of the), Vlissingen",1
+"Saudi Arabia, Dammam",1
+"Saudi Arabia, Jeddah",1
+"United States, Honolulu",1
+"United States, Houston",1
+"United States, Jacksonville",1
+"Thailand, Bangkok",1
+"United States, Long Beach",1
+"United States, Los Angeles",1
+"United States, Miami",1
+"United States, Mobile",1
+"Thailand, Laem Chabang",1
+"United States, New Orleans",1
+"Saudi Arabia, Jubail",1
+"United States, Norfolk",1
+"United States, Oakland",1
+"Saudi Arabia, King Abdullah",1
+"United States, Philadelphia",1
+"United States, Port Everglades",1
+"Mauritius, Port Louis",1
+"Senegal, Dakar",1
+"Portugal, Leixoes",1
+"Togo, Lome",1
+"Portugal, Lisbon",1
+"Lebanon, Tripoli (LB)",1
+"United States, Seattle",1
+"Peru, Callao",1
+"United States, Tacoma",1
+"United States, Tampa",1
+"Slovenia, Koper",1
+"Malta, Marsaxlokk",1
+"New Zealand, Auckland",1
+"United States, Wilmington (US-NC)",1
+"Uruguay, Montevideo",1
+"Malaysia, Bintulu",1
+"Peru, Paita",1
+"Portugal, Sines",1
+"Turkiye, Aliaga (Nemrut)",1
+"Turkiye, Ambarli",1
+"Mexico, Altamira",1
+"South Africa, Cape Town",1
+"South Africa, Coega",1
+"South Africa, Durban",1
+"Oman, Salalah",1
+"Turkiye, Evyap Pt",1
+"Turkiye, Gebze",1
+"Turkiye, Gemlik",1
+"Viet Nam, Da Nang",1
+"Viet Nam, Haiphong",1
+"Viet Nam, Ho Chi Minh City",1
+"South Africa, Port Elizabeth",1
+"Viet Nam, Qui Nhon",1
+"Viet Nam, Vung Tau",1
+"Turkiye, Iskenderun",1
+"Albania, Durres",2
