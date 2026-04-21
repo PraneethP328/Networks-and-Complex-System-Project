@@ -2,9 +2,10 @@
 ncs/
 venv/
 .venv/
+.venv-1/
+.venv-2/
 env/
 ENV/
-.venv-2/
 .env
 
 # Python
