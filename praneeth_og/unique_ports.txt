@@ -1,0 +1,944 @@
+Albania, Durres
+Algeria, Algiers
+Algeria, Annaba
+Algeria, Bejaia
+Algeria, Ghazaouet
+Algeria, Mostaganem
+Algeria, Oran
+Algeria, Skikda
+American Samoa, Pago Pago
+Angola, Cabinda
+Angola, Lobito
+Angola, Luanda
+Angola, Malongo
+Angola, Namibe
+Angola, Soyo
+Anguilla, Anguilla
+Antigua and Barbuda, St John's (AG)
+Argentina, Bahia Blanca
+Argentina, Buenos Aires
+Argentina, Puerto Madryn
+Argentina, Rosario
+Argentina, Ushuaia
+Argentina, Zarate
+Aruba, Barcadera
+Aruba, Oranjestad
+Australia, Adelaide
+Australia, Bell Bay
+Australia, Brisbane
+Australia, Burnie
+Australia, Cairns
+Australia, Dampier
+Australia, Darwin
+Australia, Devonport
+Australia, Fremantle
+Australia, Geelong
+Australia, Melbourne
+Australia, Newcastle
+Australia, Port Botany
+Australia, Port Hedland
+Australia, Port Kembla
+Australia, Sydney
+Australia, Townsville
+Australia, Weipa
+Bahamas, Freeport (BS)
+Bahamas, Nassau
+Bahrain, Bahrain
+Bangladesh, Chittagong
+Bangladesh, Mongla
+Barbados, Bridgetown
+Belgium, Antwerp
+Belgium, Ghent
+Belgium, Zeebrugge
+Belize, Belize City
+Belize, Big Creek
+Benin, Cotonou
+Bermuda, Hamilton (BM)
+Bonaire, Sint Eustatius and Saba, Kralendijk
+Brazil, Fortaleza
+Brazil, Imbituba
+Brazil, Itajai
+Brazil, Itapoa
+Brazil, Macapa
+Brazil, Manaus
+Brazil, Natal
+Brazil, Navegantes
+Brazil, Paranagua
+Brazil, Pecem
+Brazil, Rio Grande
+Brazil, Rio de Janeiro
+Brazil, Salvador
+Brazil, Santos
+Brazil, Sao Luis
+Brazil, Sepetiba
+Brazil, Suape
+Brazil, Vila do Conde
+Brazil, Vitoria
+British Virgin Islands, Tortola
+British Virgin Islands, Virgin Gorda
+Brunei Darussalam, Muara
+Bulgaria, Bourgas
+Bulgaria, Varna
+Cabo Verde, Mindelo
+Cabo Verde, Palmeira
+Cabo Verde, Porto Praia
+Cabo Verde, Sal Rei
+Cambodia, Sihanoukville
+Cameroon, Douala
+Cameroon, Kribi
+Canada, Argentia
+Canada, Corner Brook
+Canada, Halifax
+Canada, Montreal
+Canada, New Westminster
+Canada, Prince Rupert
+Canada, Saint John
+Canada, Squamish
+Canada, St John's (CA)
+Canada, Toronto
+Canada, Vancouver (CA)
+Cayman Islands, George Town
+Chile, Antofagasta
+Chile, Arica
+Chile, Coronel
+Chile, Iquique
+Chile, Lirquen
+Chile, Puerto Angamos
+Chile, Punta Arenas
+Chile, San Antonio (CL)
+Chile, San Vicente
+Chile, Valparaiso
+China, Caodeidian
+China, Changshu
+China, Da chan Bay
+China, Dafeng
+China, Dalian
+China, Dandon
+China, Dongguan
+China, Fuqing
+China, Fuzhou
+China, Haikou
+China, Hong Kong SAR, Hong Kong
+China, Huangpu
+China, Huizhou
+China, Humen
+China, Jiangyin
+China, Jingtang
+China, Jinzhou
+China, Jiujiang
+China, Lianyungang
+China, Nanjing
+China, Nansha
+China, Nantong
+China, Ningbo
+China, Qingdao
+China, Qinzhou
+China, Quanzhou
+China, Rizhao
+China, Shanghai
+China, Shantou
+China, Shekou
+China, Shenzhen
+China, Shidao
+China, Taicang
+China, Taiwan Province of, Kaohsiung
+China, Taiwan Province of, Keelung
+China, Taiwan Province of, Taichung
+China, Taiwan Province of, Taipei
+China, Tangshan
+China, Weifang
+China, Weihai
+China, Wenzhou
+China, Wiehai
+China, Wuhan
+China, Xiamen
+China, Xingang
+China, Yangpu
+China, Yantai
+China, Yantian
+China, Yingkou
+China, Zhangjiagang
+China, Zhangzhou
+China, Zhanjiang
+China, Zhuhai
+Christmas Island, Flying Fish Cove
+Colombia, Barranquilla
+Colombia, Buenaventura
+Colombia, Cartagena (CO)
+Colombia, Leticia
+Colombia, Puerto Bolivar (CO)
+Colombia, San Andres
+Colombia, Santa Marta
+Colombia, Tolu
+Colombia, Turbo
+Comoros, Moroni
+Comoros, Mutsamudu
+Congo, Pointe Noire
+Cook Islands, Aitutaki
+Cook Islands, Rarotonga
+Costa Rica, Caldera
+Costa Rica, Limon
+Costa Rica, Moin
+Cote d'Ivoire, Abidjan
+Cote d'Ivoire, San Pedro (CI)
+Croatia, Ploce
+Croatia, Rijeka
+Croatia, Split
+Cuba, Mariel
+Cuba, Moa
+Cuba, Santiago
+Curacao, Willemstad
+Cyprus, Limassol
+Dem. Rep. of the Congo, Banana
+Dem. Rep. of the Congo, Boma
+Dem. Rep. of the Congo, Matadi
+Denmark, Aalborg
+Denmark, Aarhus
+Denmark, Copenhagen
+Denmark, Esbjerg
+Denmark, Fredericia
+Denmark, Grenaa
+Denmark, Hundested
+Denmark, Kalundborg
+Denmark, Skagen
+Djibouti, Djibouti
+Dominica, Roseau
+Dominican Republic, Caucedo
+Dominican Republic, Manzanillo (DO)
+Dominican Republic, Puerto Plata
+Dominican Republic, Rio Haina
+Ecuador, Guayaquil
+Ecuador, Manta
+Ecuador, Posorja
+Ecuador, Puerto Bolivar (EC)
+Egypt, Alexandria
+Egypt, Damietta
+Egypt, El Dekheila
+Egypt, El Sokhna
+Egypt, Port Said
+El Salvador, Acajutla
+El Salvador, San Salvador
+Equatorial Guinea, Bata
+Equatorial Guinea, Malabo
+Eritrea, Massawa
+Estonia, Kunda
+Estonia, Muuga
+Estonia, Paldiski
+Estonia, Tallinn
+Faroe Islands, Kollafjordur
+Faroe Islands, Torshavn
+Fiji, Lautoka
+Fiji, Suva
+Finland, Hamina
+Finland, Hanko
+Finland, Helsinki
+Finland, Kemi
+Finland, Kokkola (Karleby)
+Finland, Kotka
+Finland, Oulu
+Finland, Pietarsaari (Jakobstad)
+Finland, Pori (Bjorneborg)
+Finland, Rauma
+Finland, Tornio
+Finland, Turku
+Finland, Valkom (Valko)
+France, Bassens
+France, Brest
+France, Dunkirk
+France, Fos
+France, La Pallice
+France, La Rochelle
+France, Le Havre
+France, Marseilles
+France, Montoir
+France, Port Vendres
+France, Radicatel
+France, Rouen
+France, Sete
+French Guiana, Degrad des Cannes
+French Polynesia, Bora Bora
+French Polynesia, Papeete
+Gabon, Libreville
+Gabon, Port Gentil
+Gambia, Banjul
+Georgia, Batumi
+Georgia, Poti
+Germany, Brake
+Germany, Bremen
+Germany, Bremerhaven
+Germany, Cuxhaven
+Germany, Emden
+Germany, Hamburg
+Germany, Kiel
+Germany, Lubeck
+Germany, Rostock
+Germany, Travemunde
+Germany, Wilhelmshaven
+Ghana, Takoradi
+Ghana, Tema
+Gibraltar, Gibraltar
+Greece, Heraklion
+Greece, Piraeus
+Greece, Thessaloniki
+Greece, Volos
+Greenland, Nuuk
+Greenland, Sisimiut
+Grenada, St George's
+Guadeloupe, Gustavia
+Guadeloupe, Pointe-a-Pitre
+Guam, Apra
+Guam, Piti
+Guatemala, Puerto Barrios
+Guatemala, Puerto Quetzal
+Guatemala, Santo Tomas de Castilla
+Guinea, Conakry
+Guinea-Bissau, Bissau
+Guyana, Georgetown (GY)
+Haiti, Cap Haitien
+Haiti, Laffiteau
+Haiti, Port-au-Prince
+Honduras, Puerto Castilla
+Honduras, Puerto Cortes
+Honduras, Roatan I
+Honduras, San Lorenzo
+Iceland, Bildudalur
+Iceland, Grundarfjordur, Sanafellness
+Iceland, Reydharfjordur
+Iceland, Reykjavik
+Iceland, Vestmannaeyjar
+India, Chennai
+India, Cochin
+India, Ennore
+India, Haldia
+India, Hazira
+India, Kandla
+India, Kattupalli
+India, Kolkata (Calcutta)
+India, Krishnapatnam
+India, Mangalore
+India, Mormugao
+India, Mumbai
+India, Mundra
+India, New Mangalore
+India, Nhava Sheva
+India, Paradip
+India, Pipavav
+India, Port Blair
+India, Tuticorin
+India, Visakhapatnam
+Indonesia, Ambon
+Indonesia, Balikpapan
+Indonesia, Banjarmasin
+Indonesia, Batam Island
+Indonesia, Belawan
+Indonesia, Benete Bay
+Indonesia, Bengkulu
+Indonesia, Benoa
+Indonesia, Bitung
+Indonesia, Gorontalo
+Indonesia, Jakarta
+Indonesia, Jayapura
+Indonesia, Kendari
+Indonesia, Kumai
+Indonesia, Kupang
+Indonesia, Luwuk
+Indonesia, Makassar
+Indonesia, Maumere
+Indonesia, Medan
+Indonesia, Merauke
+Indonesia, Padang
+Indonesia, Palembang
+Indonesia, Panjang
+Indonesia, Pantoloan
+Indonesia, Pekanbaru, Sumatra
+Indonesia, Perawang
+Indonesia, Pontianak
+Indonesia, Samarinda
+Indonesia, Semarang
+Indonesia, Sorong
+Indonesia, Surabaya
+Indonesia, Tanjung Pinang
+Indonesia, Tarakan
+Indonesia, Ternate
+Indonesia, Timika
+Indonesia, Tolitoli
+Indonesia, Tual
+Iran (Islamic Republic of), Abadan
+Iran (Islamic Republic of), Asaluyeh
+Iran (Islamic Republic of), Bandar Abbas
+Iran (Islamic Republic of), Bandar Assaluyeh
+Iran (Islamic Republic of), Bandar Imam Khomeini
+Iran (Islamic Republic of), Bushehr
+Iran (Islamic Republic of), Khorramshahr
+Iraq, Abu al Fulus
+Iraq, Basrah
+Iraq, Umm Qasr
+Ireland, Cork
+Ireland, Dublin
+Ireland, Waterford
+Israel, Ashdod
+Israel, Haifa
+Italy, Ancona
+Italy, Bari
+Italy, Cagliari
+Italy, Catania
+Italy, Civitavecchia
+Italy, Genoa
+Italy, Gioia Tauro
+Italy, La Spezia
+Italy, Leghorn
+Italy, Marina di Carrara
+Italy, Naples
+Italy, Olbia
+Italy, Palermo
+Italy, Pozzuoli
+Italy, Ravenna
+Italy, Salerno
+Italy, Savona
+Italy, Taranto
+Italy, Trapani
+Italy, Trieste
+Italy, Vado Ligure
+Italy, Venice
+Jamaica, Kingston (JM)
+Jamaica, Montego Bay
+Japan, Aburatsu
+Japan, Akita
+Japan, Chiba
+Japan, Fukuyama
+Japan, Hachinoe
+Japan, Hakata
+Japan, Hibikishinko
+Japan, Hiroshima
+Japan, Hitachi
+Japan, Hososhima
+Japan, Imabari
+Japan, Imari
+Japan, Ishikariwan Shinko
+Japan, Iwakuni
+Japan, Iyomishima
+Japan, Kanazawa
+Japan, Kashima
+Japan, Kawasaki
+Japan, Kitakyushu/Hibiki
+Japan, Kobe
+Japan, Kochi
+Japan, Kumamoto
+Japan, Maizuru
+Japan, Matsuyama
+Japan, Miike
+Japan, Mishima, Kawanoe
+Japan, Mitajiri
+Japan, Mizushima
+Japan, Moji
+Japan, Muroran
+Japan, Nagasaki
+Japan, Nagoya
+Japan, Naha
+Japan, Naoetsu
+Japan, Niigata
+Japan, Oita
+Japan, Omaezaki
+Japan, Onahama
+Japan, Osaka
+Japan, Otake
+Japan, Otaru
+Japan, Sakai
+Japan, Sakaiminato
+Japan, Sakata
+Japan, Senboku
+Japan, Sendai
+Japan, Shibushi
+Japan, Shimizu
+Japan, Takamatsu
+Japan, Tokushima
+Japan, Tokuyama
+Japan, Tokyo
+Japan, Tomakomai
+Japan, Toyama Shinko
+Japan, Toyohashi
+Japan, Tsuruga
+Japan, Ube
+Japan, Wakayama
+Japan, Yatsushiro
+Japan, Yokkaichi
+Japan, Yokohama
+Jordan, Aqaba
+Kenya, Mombasa
+Kiribati, Betio
+Kuwait, Shuaiba
+Kuwait, Shuwaikh
+Latvia, Riga
+Lebanon, Beirut
+Lebanon, Tripoli (LB)
+Liberia, Monrovia
+Libya, Benghazi
+Libya, Khoms
+Libya, Marsa el Brega
+Libya, Misurata
+Libya, Tripoli (LY)
+Lithuania, Klaipeda
+Madagascar, Antsiranana
+Madagascar, Ehoala
+Madagascar, Mahajanga
+Madagascar, Nosy Be
+Madagascar, Toamasina
+Madagascar, Toliary
+Malaysia, Bintulu
+Malaysia, Kota Kinabalu
+Malaysia, Kuantan
+Malaysia, Kuching
+Malaysia, Labuan
+Malaysia, Pasir Gudang
+Malaysia, Penang
+Malaysia, Port Klang
+Malaysia, Sandakan
+Malaysia, Sibu
+Malaysia, Tanjung Pelepas
+Malaysia, Tawau
+Maldives, Male
+Malta, Marsaxlokk
+Marshall Islands, Kwajalein
+Marshall Islands, Majuro
+Martinique, Fort de France
+Mauritania, Nouadhibou
+Mauritania, Nouakchott
+Mauritius, Port Louis
+Mauritius, Port Mathurin
+Mayotte, Longoni
+Mexico, Altamira
+Mexico, Coatzacoalcos
+Mexico, Ensenada
+Mexico, Guaymas
+Mexico, Lazaro Cardenas
+Mexico, Manzanillo (MX)
+Mexico, Mazatlan
+Mexico, Progreso
+Mexico, Puerto Chiapas
+Mexico, Puerto Morelos
+Mexico, Santa Rosalia
+Mexico, Tampico
+Mexico, Tuxpan
+Mexico, Veracruz
+Micronesia (Federated States of), Kosrae
+Micronesia (Federated States of), Pohnpei
+Micronesia (Federated States of), Truk
+Micronesia (Federated States of), Yap
+Montenegro, Bar
+Montserrat, Plymouth (MS)
+Morocco, Agadir
+Morocco, Casablanca
+Morocco, Nador
+Morocco, Tanger Med
+Mozambique, Beira
+Mozambique, Maputo
+Mozambique, Nacala
+Mozambique, Palma (MZ)
+Mozambique, Pemba
+Mozambique, Quelimane
+Myanmar, Rangoon
+Myanmar, Thilawa
+Namibia, Luderitz
+Namibia, Walvis Bay
+Netherlands (Kingdom of the), Amsterdam
+Netherlands (Kingdom of the), Botlek
+Netherlands (Kingdom of the), Ijmuiden
+Netherlands (Kingdom of the), Moerdijk
+Netherlands (Kingdom of the), Rotterdam
+Netherlands (Kingdom of the), Terneuzen
+Netherlands (Kingdom of the), Vlissingen
+New Caledonia, Noumea
+New Caledonia, Prony
+New Zealand, Auckland
+New Zealand, Bluff Harbour
+New Zealand, Lyttelton
+New Zealand, Marsden Point
+New Zealand, Napier
+New Zealand, Nelson
+New Zealand, Port Chalmers
+New Zealand, Tauranga
+New Zealand, Timaru
+New Zealand, Wellington
+Nicaragua, Corinto
+Nicaragua, Rama (Arlen Siu)
+Nigeria, Apapa
+Nigeria, Calabar
+Nigeria, Lagos
+Nigeria, Lekki
+Nigeria, Onne
+Nigeria, Port Harcourt
+Nigeria, Tin Can Island
+Niue, Alofi
+Norfolk Island, Norfolk I
+Northern Mariana Islands, Saipan Island
+Norway, Aalesund
+Norway, Ardalstangen
+Norway, Averoy
+Norway, Bergen
+Norway, Bodo
+Norway, Brevik
+Norway, Drammen
+Norway, Egersund
+Norway, Floro
+Norway, Fredrikstad
+Norway, Fusa
+Norway, Gjemnes
+Norway, Glomfjord
+Norway, Haavik
+Norway, Hammerfest
+Norway, Harstad
+Norway, Haugesund
+Norway, Hitra
+Norway, Hoyanger
+Norway, Ikornnes
+Norway, Kristiansand
+Norway, Kvinesdal
+Norway, Larvik
+Norway, Maaloy
+Norway, Molde
+Norway, Mosjoen
+Norway, Moss
+Norway, Odda
+Norway, Orkanger
+Norway, Oslo
+Norway, Rorvik
+Norway, Salten
+Norway, Sauda
+Norway, Stavanger
+Norway, Stokmarknes
+Norway, Stord
+Norway, Sunndalsora
+Norway, Svelgen
+Norway, Svolvaer
+Norway, Tananger
+Norway, Tromso
+Norway, Trondheim
+Oman, Duqm
+Oman, Salalah
+Oman, Sohar
+Pakistan, Gwadar
+Pakistan, Karachi
+Pakistan, Port Qasim
+Palau, Koror
+Panama, Almirante
+Panama, Balboa
+Panama, Coco Solo
+Panama, Colon
+Panama, Cristobal
+Panama, Manzanillo (PA)
+Panama, Panama
+Panama, Rodman
+Papua New Guinea, Alotau
+Papua New Guinea, Buka
+Papua New Guinea, Kimbe
+Papua New Guinea, Lae
+Papua New Guinea, Lihir Is
+Papua New Guinea, Madang
+Papua New Guinea, Motukea Island
+Papua New Guinea, Oro Bay
+Papua New Guinea, Port Moresby
+Papua New Guinea, Rabaul
+Papua New Guinea, Wewak
+Paraguay, Asuncion
+Peru, Callao
+Peru, Ilo
+Peru, Iquitos
+Peru, Matarani
+Peru, Paita
+Peru, Pisco
+Philippines, Bacolod
+Philippines, Batangas
+Philippines, Cagayan de Oro
+Philippines, Cebu
+Philippines, Cotabato
+Philippines, Dadiangas
+Philippines, Davao
+Philippines, Dumaguete
+Philippines, Iloilo
+Philippines, Manila
+Philippines, Mindanao Terminal
+Philippines, Nasipit
+Philippines, Ozamiz
+Philippines, Polloc
+Philippines, Puerto Princesa
+Philippines, Roxas
+Philippines, Subic Bay
+Philippines, Surigao
+Philippines, Tagbilaran
+Philippines, Zamboanga
+Poland, Gdansk
+Poland, Gdynia
+Poland, Swinoujscie
+Poland, Szczecin
+Portugal, Canical
+Portugal, Figueira da Foz
+Portugal, Flores
+Portugal, Horta
+Portugal, Leixoes
+Portugal, Lisbon
+Portugal, Pico
+Portugal, Ponta Delgada
+Portugal, Porto Santo
+Portugal, Praia da Graciosa
+Portugal, Praia da Vitoria
+Portugal, Setubal
+Portugal, Sines
+Portugal, Velas
+Portugal, Vila do Porto
+Puerto Rico, San Juan
+Qatar, Hamad
+Qatar, Mesaieed
+Republic of Korea, Daesan/Seosan
+Republic of Korea, Incheon
+Republic of Korea, Kunsan (Gunsan)
+Republic of Korea, Kwangyang (Gwangyang)
+Republic of Korea, Mokpo
+Republic of Korea, Pohang
+Republic of Korea, Pusan
+Republic of Korea, Pyeongaek
+Republic of Korea, Pyongtaek
+Republic of Korea, Ulsan
+Republic of Moldova, Giurgiulesti
+Reunion, Pointe des Galets
+Romania, Constantza
+Russian Federation, Archangel
+Russian Federation, Bronka
+Russian Federation, Dudinka
+Russian Federation, Kaliningrad
+Russian Federation, Korsakov
+Russian Federation, Magadan
+Russian Federation, Novorossijsk
+Russian Federation, Petropavlovsk
+Russian Federation, St Petersburg
+Russian Federation, Ust Luga
+Russian Federation, Vladivostok
+Russian Federation, Vostochniy
+Russian Federation, Zarubino
+Saint Kitts and Nevis, Basseterre
+Saint Kitts and Nevis, Charlestown
+Saint Lucia, Port Castries
+Saint Vincent and the Grenadines, Campden Park
+Saint Vincent and the Grenadines, Kingstown
+Samoa, Apia
+Sao Tome and Principe, Sao Tome
+Saudi Arabia, Dammam
+Saudi Arabia, Jeddah
+Saudi Arabia, Jubail
+Saudi Arabia, King Abdullah
+Saudi Arabia, Yanbu
+Senegal, Dakar
+Seychelles, Port Victoria
+Sierra Leone, Freetown
+Singapore, Singapore
+Sint Maarten (Dutch part), Philipsburg
+Slovenia, Koper
+Solomon Islands, Honiara
+Solomon Islands, Noro
+Somalia, Berbera
+Somalia, Bossaso
+Somalia, Kismayu
+Somalia, Mogadiscio
+South Africa, Cape Town
+South Africa, Coega
+South Africa, Durban
+South Africa, East London
+South Africa, Port Elizabeth
+South Africa, Richards Bay
+Spain, Algeciras
+Spain, Alicante
+Spain, Almeria
+Spain, Arrecife
+Spain, Barcelona
+Spain, Bilbao
+Spain, Cadiz
+Spain, Cartagena (ES)
+Spain, Castellon
+Spain, Ferrol
+Spain, Gijon
+Spain, Huelva
+Spain, Las Palmas
+Spain, Malaga
+Spain, Marin
+Spain, Melilla
+Spain, Puerto Del Rosario
+Spain, Sagunto
+Spain, Santa Cruz de Tenerife
+Spain, Santa Cruz de la Palma
+Spain, Santander
+Spain, Seville
+Spain, Tarragona
+Spain, Valencia
+Spain, Vigo
+Spain, Villagarcia
+Sri Lanka, Colombo
+Sudan, Port Sudan
+Suriname, Paramaribo
+Sweden, Ahus
+Sweden, Gavle
+Sweden, Gothenburg
+Sweden, Halmstad
+Sweden, Helsinborg
+Sweden, Karlstad
+Sweden, Norrkoping
+Sweden, Oskarshamn
+Sweden, Oxelosund
+Sweden, Pitea
+Sweden, Sodertalje
+Sweden, Stockholm
+Sweden, Sundsvall
+Sweden, Umea
+Sweden, Varberg
+Sweden, Vasteras
+Syrian Arab Republic, Latakia
+Syrian Arab Republic, Tartous
+Thailand, Bangkok
+Thailand, Laem Chabang
+Thailand, Phuket
+Thailand, Sahathai
+Thailand, Songkhla
+Thailand, Sriracha
+Timor-Leste, Dili
+Togo, Lome
+Tonga, Nukualofa
+Tonga, Vavau
+Trinidad and Tobago, Point Lisas
+Trinidad and Tobago, Port of Spain
+Tunisia, Bizerta
+Tunisia, Rades
+Tunisia, Sfax
+Tunisia, Sousse
+Tunisia, Tunis
+Turkiye, Aliaga (Nemrut)
+Turkiye, Ambarli
+Turkiye, Antalya
+Turkiye, Bandirma
+Turkiye, Derince
+Turkiye, Diliskelesi
+Turkiye, Eregli
+Turkiye, Evyap Pt
+Turkiye, Gebze
+Turkiye, Gemlik
+Turkiye, Haydarpasa
+Turkiye, Iskenderun
+Turkiye, Izmir
+Turkiye, Izmit Korfezi
+Turkiye, Kumport
+Turkiye, Limas
+Turkiye, Mardas
+Turkiye, Marport
+Turkiye, Mersin
+Turkiye, Nemruth Bay
+Turkiye, Samsun
+Turkiye, Tekirdag
+Turkiye, Trabzon
+Turkiye, Yarimca
+Turkiye, Yilport
+Turks and Caicos Islands, Grand Turk
+Tuvalu, Port Funafuti
+Ukraine, Chornomorsk
+Ukraine, Odessa
+Ukraine, Yuzhny
+United Arab Emirates, Abu Dhabi
+United Arab Emirates, Ajman
+United Arab Emirates, Jebel Ali
+United Arab Emirates, Khalifa
+United Arab Emirates, Khor Fakkan
+United Arab Emirates, Ruwais
+United Arab Emirates, Sharjah
+United Arab Emirates, Umm al Qaiwain
+United Kingdom, Aberdeen
+United Kingdom, Belfast
+United Kingdom, Blyth
+United Kingdom, Bristol
+United Kingdom, Dagenham
+United Kingdom, Dover
+United Kingdom, Felixstowe
+United Kingdom, Fowey
+United Kingdom, Grangemouth
+United Kingdom, Greenock
+United Kingdom, Hull
+United Kingdom, Immingham
+United Kingdom, Liverpool (GB)
+United Kingdom, London Gateway
+United Kingdom, Poole
+United Kingdom, Portsmouth (GB)
+United Kingdom, Scrabster
+United Kingdom, Southampton
+United Kingdom, Tees
+United Kingdom, Thamesport
+United Kingdom, Tilbury
+United Kingdom, Tyne
+United Republic of Tanzania, Dar es Salaam
+United Republic of Tanzania, Zanzibar
+United States Virgin Islands, St Croix
+United States Virgin Islands, St Thomas
+United States, Anchorage
+United States, Baltimore
+United States, Beaumont
+United States, Boston (US)
+United States, Brunswick
+United States, Camden
+United States, Charleston
+United States, Chester
+United States, Cleveland
+United States, Corpus Christi
+United States, Dutch Harbour
+United States, Eastport
+United States, Everett (US-WA)
+United States, Fernandina
+United States, Freeport (US)
+United States, Galveston
+United States, Gloucester City
+United States, Gulfport
+United States, Honolulu
+United States, Houston
+United States, Jacksonville
+United States, Kodiak
+United States, Long Beach
+United States, Los Angeles
+United States, Miami
+United States, Mobile
+United States, Morehead City
+United States, New Orleans
+United States, New York/New Jersey
+United States, Norfolk
+United States, Oakland
+United States, Panama City
+United States, Philadelphia
+United States, Port Everglades
+United States, Port Hueneme
+United States, Port Manatee
+United States, Portland (US-ME)
+United States, Portland (US-OR)
+United States, San Diego
+United States, Savannah
+United States, Seattle
+United States, Stockton
+United States, Tacoma
+United States, Tampa
+United States, Vancouver (US)
+United States, West Palm Beach
+United States, Wilmington (US-DE)
+United States, Wilmington (US-NC)
+Uruguay, Montevideo
+Uruguay, Punta Pereyra
+Vanuatu, Luganville
+Vanuatu, Port Vila
+Vanuatu, Santo
+Venezuela (Bolivarian Rep. of), El Guamache
+Venezuela (Bolivarian Rep. of), Guanta
+Venezuela (Bolivarian Rep. of), Guaranao Bay
+Venezuela (Bolivarian Rep. of), La Guaira
+Venezuela (Bolivarian Rep. of), Maracaibo
+Venezuela (Bolivarian Rep. of), Palua
+Venezuela (Bolivarian Rep. of), Puerto Cabello
+Venezuela (Bolivarian Rep. of), Puerto Sucre
+Viet Nam, Chu Lai
+Viet Nam, Da Nang
+Viet Nam, Haiphong
+Viet Nam, Ho Chi Minh City
+Viet Nam, Nghi Son
+Viet Nam, Qui Nhon
+Viet Nam, Vung Tau
+Yemen, Aden
+Yemen, Mukalla

@@ -1,0 +1,82 @@
+Port,Clustering_Coefficient,Degree
+"Australia, Weipa",1.0,2
+"Honduras, San Lorenzo",1.0,2
+"Norway, Moss",1.0,3
+"Norway, Stavanger",1.0,2
+"Philippines, Cotabato",1.0,2
+"Micronesia (Federated States of), Pohnpei",1.0,2
+"Micronesia (Federated States of), Kosrae",1.0,2
+"Norway, Gjemnes",1.0,2
+"Australia, Cairns",1.0,2
+"Finland, Hanko",1.0,2
+"Finland, Tornio",1.0,2
+"China, Shenzhen",1.0,6
+"Philippines, Ozamiz",1.0,2
+"Aruba, Barcadera",1.0,2
+"Mozambique, Pemba",1.0,3
+"Bangladesh, Mongla",1.0,2
+"Saint Vincent and the Grenadines, Kingstown",1.0,2
+"Norway, Haavik",1.0,2
+"Belize, Belize City",1.0,2
+"Bangladesh, Chittagong",0.958019801980198,101
+"Senegal, Dakar",0.9514066496163683,69
+"Cyprus, Limassol",0.9484684684684684,75
+"Greece, Thessaloniki",0.9469026548672567,114
+"Dominican Republic, Rio Haina",0.9460475400773908,135
+"China, Haikou",0.9455782312925171,99
+"Croatia, Rijeka",0.9421487603305785,121
+"South Africa, Port Elizabeth",0.94167916041979,116
+"Costa Rica, Moin",0.9413002314327793,98
+"China, Nantong",0.940974605353466,94
+"China, Nanjing",0.940974605353466,94
+"South Africa, Coega",0.9395174991505266,109
+"Costa Rica, Limon",0.9389240506329114,80
+"Russian Federation, Vostochniy",0.938572719060524,82
+"Jordan, Aqaba",0.9382230172927848,130
+"Chile, Iquique",0.9378217821782178,101
+"China, Zhangjiagang",0.9376327959005124,127
+"China, Tangshan",0.9376327959005124,127
+"China, Jinzhou",0.9376327959005124,127
+"Lebanon, Tripoli (LB)",0.9374787631668365,109
+"China, Wuhan",0.9371794871794872,40
+"China, Caodeidian",0.9371794871794872,40
+"Djibouti, Djibouti",0.9364341085271318,130
+"Russian Federation, Vladivostok",0.9361147327249022,118
+"Colombia, Turbo",0.9359596713965646,104
+"Colombia, Barranquilla",0.9358137894551225,107
+"China, Wiehai",0.9352226720647774,39
+"China, Dafeng",0.9352226720647774,39
+"China, Zhuhai",0.9348837209302325,130
+"Slovenia, Koper",0.9343065693430657,138
+"Congo, Pointe Noire",0.9338217338217338,91
+"India, Krishnapatnam",0.9337776367290808,138
+"Benin, Cotonou",0.9336996336996337,105
+"Brazil, Sepetiba",0.9333408147233756,134
+"Chile, Lirquen",0.933083645443196,90
+"Cote d'Ivoire, Abidjan",0.9325252525252525,100
+"Turkiye, Evyap Pt",0.9321171918186844,135
+"China, Dandon",0.9314750290360047,42
+"Brazil, Suape",0.9314503332275468,138
+"Brazil, Itajai",0.931153353688565,143
+"Ukraine, Odessa",0.9311111111111111,100
+"Turkiye, Marport",0.9308666017526777,79
+"Italy, Ancona",0.9305860805860806,105
+"Turkiye, Kumport",0.9304426377597109,82
+"United Arab Emirates, Khor Fakkan",0.9302631578947368,96
+"Italy, Civitavecchia",0.9297490157480315,128
+"China, Humen",0.929710640236956,133
+"China, Zhanjiang",0.929710640236956,133
+"Italy, Vado Ligure",0.9296116504854369,104
+"Mauritius, Port Louis",0.9293598233995585,151
+"India, Visakhapatnam",0.9293068578782865,148
+"China, Dongguan",0.9285714285714286,8
+"Italy, Ravenna",0.9281512605042017,120
+"China, Wenzhou",0.9280719280719281,78
+"Algeria, Algiers",0.927683615819209,60
+"Chile, Coronel",0.9276289484206317,123
+"Kenya, Mombasa",0.9275461380724539,77
+"Canada, Prince Rupert",0.9268643306379155,106
+"Netherlands (Kingdom of the), Moerdijk",0.9268434014196726,118
+"Romania, Constantza",0.9266757865937072,86
+"Colombia, Santa Marta",0.9262732119874977,148
+"China, Shidao",0.9259259259259259,27

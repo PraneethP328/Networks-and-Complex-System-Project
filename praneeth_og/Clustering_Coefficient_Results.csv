@@ -1,0 +1,808 @@
+Port,Clustering_Coefficient,Degree
+"Australia, Weipa",1.0,2
+"Honduras, San Lorenzo",1.0,2
+"Norway, Moss",1.0,3
+"Norway, Stavanger",1.0,2
+"Philippines, Cotabato",1.0,2
+"Micronesia (Federated States of), Pohnpei",1.0,2
+"Micronesia (Federated States of), Kosrae",1.0,2
+"Norway, Gjemnes",1.0,2
+"Australia, Cairns",1.0,2
+"Finland, Hanko",1.0,2
+"Finland, Tornio",1.0,2
+"China, Shenzhen",1.0,6
+"Philippines, Ozamiz",1.0,2
+"Aruba, Barcadera",1.0,2
+"Mozambique, Pemba",1.0,3
+"Bangladesh, Mongla",1.0,2
+"Saint Vincent and the Grenadines, Kingstown",1.0,2
+"Norway, Haavik",1.0,2
+"Belize, Belize City",1.0,2
+"Bangladesh, Chittagong",0.958019801980198,101
+"Senegal, Dakar",0.9514066496163683,69
+"Cyprus, Limassol",0.9484684684684684,75
+"Greece, Thessaloniki",0.9469026548672567,114
+"Dominican Republic, Rio Haina",0.9460475400773908,135
+"China, Haikou",0.9455782312925171,99
+"Croatia, Rijeka",0.9421487603305785,121
+"South Africa, Port Elizabeth",0.94167916041979,116
+"Costa Rica, Moin",0.9413002314327793,98
+"China, Nantong",0.940974605353466,94
+"China, Nanjing",0.940974605353466,94
+"South Africa, Coega",0.9395174991505266,109
+"Costa Rica, Limon",0.9389240506329114,80
+"Russian Federation, Vostochniy",0.938572719060524,82
+"Jordan, Aqaba",0.9382230172927848,130
+"Chile, Iquique",0.9378217821782178,101
+"China, Zhangjiagang",0.9376327959005124,127
+"China, Tangshan",0.9376327959005124,127
+"China, Jinzhou",0.9376327959005124,127
+"Lebanon, Tripoli (LB)",0.9374787631668365,109
+"China, Wuhan",0.9371794871794872,40
+"China, Caodeidian",0.9371794871794872,40
+"Djibouti, Djibouti",0.9364341085271318,130
+"Russian Federation, Vladivostok",0.9361147327249022,118
+"Colombia, Turbo",0.9359596713965646,104
+"Colombia, Barranquilla",0.9358137894551225,107
+"China, Wiehai",0.9352226720647774,39
+"China, Dafeng",0.9352226720647774,39
+"China, Zhuhai",0.9348837209302325,130
+"Slovenia, Koper",0.9343065693430657,138
+"Congo, Pointe Noire",0.9338217338217338,91
+"India, Krishnapatnam",0.9337776367290808,138
+"Benin, Cotonou",0.9336996336996337,105
+"Brazil, Sepetiba",0.9333408147233756,134
+"Chile, Lirquen",0.933083645443196,90
+"Cote d'Ivoire, Abidjan",0.9325252525252525,100
+"Turkiye, Evyap Pt",0.9321171918186844,135
+"China, Dandon",0.9314750290360047,42
+"Brazil, Suape",0.9314503332275468,138
+"Brazil, Itajai",0.931153353688565,143
+"Ukraine, Odessa",0.9311111111111111,100
+"Turkiye, Marport",0.9308666017526777,79
+"Italy, Ancona",0.9305860805860806,105
+"Turkiye, Kumport",0.9304426377597109,82
+"United Arab Emirates, Khor Fakkan",0.9302631578947368,96
+"Italy, Civitavecchia",0.9297490157480315,128
+"China, Humen",0.929710640236956,133
+"China, Zhanjiang",0.929710640236956,133
+"Italy, Vado Ligure",0.9296116504854369,104
+"Mauritius, Port Louis",0.9293598233995585,151
+"India, Visakhapatnam",0.9293068578782865,148
+"China, Dongguan",0.9285714285714286,8
+"Italy, Ravenna",0.9281512605042017,120
+"China, Wenzhou",0.9280719280719281,78
+"Algeria, Algiers",0.927683615819209,60
+"Chile, Coronel",0.9276289484206317,123
+"Kenya, Mombasa",0.9275461380724539,77
+"Canada, Prince Rupert",0.9268643306379155,106
+"Netherlands (Kingdom of the), Moerdijk",0.9268434014196726,118
+"Romania, Constantza",0.9266757865937072,86
+"Colombia, Santa Marta",0.9262732119874977,148
+"China, Shidao",0.9259259259259259,27
+"Turkiye, Gebze",0.9254881808838643,140
+"United Kingdom, Immingham",0.925420501428118,138
+"United Kingdom, Tees",0.9253928866832093,156
+"United Kingdom, Hull",0.9253816359079517,133
+"Guatemala, Puerto Quetzal",0.9252572316055135,102
+"Russian Federation, Novorossijsk",0.9252424147638411,139
+"Canada, Montreal",0.9252336448598131,107
+"United States, Tampa",0.9247787610619469,113
+"Brazil, Salvador",0.9246223449122,162
+"Poland, Gdynia",0.9245384285100902,137
+"France, Marseilles",0.9238490827275874,108
+"Republic of Korea, Pohang",0.923682140047207,124
+"China, Weihai",0.9233617178822658,74
+"United States, Boston (US)",0.923013923013923,111
+"India, Kolkata (Calcutta)",0.9225490196078432,120
+"Spain, Tarragona",0.9222685571309425,110
+"United Kingdom, Greenock",0.9221782178217822,101
+"New Zealand, Tauranga",0.9221085759244689,124
+"Sweden, Gothenburg",0.9220617916472598,114
+"Libya, Misurata",0.9213691026827012,47
+"Iraq, Umm Qasr",0.921209858103062,104
+"United Arab Emirates, Sharjah",0.9211562630917469,155
+"France, Montoir",0.9208791208791208,105
+"Chile, Antofagasta",0.9207108680792891,77
+"Brazil, Pecem",0.9203907203907203,91
+"Angola, Luanda",0.9202797202797203,66
+"Malaysia, Kota Kinabalu",0.9202583675866118,131
+"China, Changshu",0.9202185792349726,61
+"Chile, Valparaiso",0.9200828157349896,70
+"Chile, Arica",0.9200828157349896,70
+"Republic of Korea, Daesan/Seosan",0.9200447928331467,95
+"Chile, Puerto Angamos",0.9200411099691675,140
+"Spain, Arrecife",0.9197979797979798,100
+"Portugal, Setubal",0.9197530864197531,81
+"New Zealand, Auckland",0.9193277310924369,120
+"China, Zhangzhou",0.9192273924495171,68
+"Trinidad and Tobago, Port of Spain",0.9189378057302585,54
+"Ireland, Dublin",0.9186046511627907,44
+"Brazil, Navegantes",0.9183643665571376,166
+"United States, Freeport (US)",0.9179575444635686,84
+"Mozambique, Maputo",0.9175475687103594,44
+"Netherlands (Kingdom of the), Amsterdam",0.9171344560278001,87
+"Egypt, El Dekheila",0.9165501165501165,66
+"Mexico, Ensenada",0.9162280701754386,96
+"Nigeria, Lagos",0.9160272804774083,69
+"Brazil, Manaus",0.9160054719562244,86
+"Cameroon, Douala",0.9158469945355191,61
+"Nigeria, Tin Can Island",0.9151515151515152,66
+"United States, Honolulu",0.9149476356712155,138
+"United Kingdom, Bristol",0.9147157190635451,92
+"Spain, Malaga",0.9140902872777018,86
+"Lithuania, Klaipeda",0.9140534262485482,42
+"Morocco, Agadir",0.9138813610358326,82
+"Republic of Korea, Pyongtaek",0.9138102906218848,162
+"United Kingdom, Grangemouth",0.912962962962963,81
+"Brazil, Itapoa",0.9129332206255283,169
+"Philippines, Cebu",0.9128503075871497,77
+"Spain, Alicante",0.9126050420168067,85
+"Spain, Cadiz",0.9123661148977604,79
+"Spain, Cartagena (ES)",0.9123661148977604,79
+"China, Jingtang",0.9122807017543859,19
+"China, Weifang",0.9122807017543859,19
+"China, Huizhou",0.9120879120879121,14
+"Spain, Gijon",0.9119298245614035,76
+"Guatemala, Puerto Barrios",0.9118046132971506,67
+"Russian Federation, St Petersburg",0.9112084702446148,166
+"India, Kandla",0.910960916838084,83
+"Mexico, Progreso",0.9109243697478991,85
+"Philippines, Davao",0.9106306306306307,75
+"Malaysia, Kuantan",0.9105562579013906,113
+"Turkiye, Haydarpasa",0.9104377104377105,55
+"Philippines, Cagayan de Oro",0.9102615694164989,71
+"Australia, Fremantle",0.9100707850707851,112
+"Iran (Islamic Republic of), Bandar Abbas",0.9097744360902256,57
+"Myanmar, Rangoon",0.9097560975609756,41
+"Cambodia, Sihanoukville",0.9097560975609756,41
+"Peru, Paita",0.9085826111266424,147
+"India, Kattupalli",0.90849917701631,164
+"Spain, Castellon",0.9083541619328941,163
+"Ecuador, Puerto Bolivar (EC)",0.9081585081585082,66
+"Ecuador, Posorja",0.9081585081585082,66
+"Italy, Salerno",0.9079697747362419,168
+"Italy, Venice",0.9079697747362419,168
+"Argentina, Bahia Blanca",0.9075391180654339,38
+"Papua New Guinea, Lae",0.9064935064935065,56
+"Viet Nam, Qui Nhon",0.9063657203315112,107
+"New Zealand, Napier",0.9063063063063063,75
+"Spain, Santa Cruz de Tenerife",0.9062838179063559,167
+"Spain, Sagunto",0.9060109289617486,61
+"Brazil, Rio de Janeiro",0.9054844006568145,175
+"Australia, Adelaide",0.9044260271557044,107
+"China, Jiujiang",0.9044117647058824,17
+"New Zealand, Lyttelton",0.903962703962704,66
+"Indonesia, Semarang",0.903954802259887,60
+"United States, Dutch Harbour",0.9037290715372908,73
+"Germany, Bremen",0.9034234234234234,75
+"Brazil, Vila do Conde",0.9022774327122153,70
+"Trinidad and Tobago, Point Lisas",0.9014396456256921,43
+"United Kingdom, Belfast",0.9013914095583787,58
+"India, Haldia",0.9012273524254821,59
+"Chile, San Vicente",0.9011764705882352,51
+"Germany, Lubeck",0.9010526315789473,76
+"Guatemala, Santo Tomas de Castilla",0.9006493506493507,56
+"Spain, Ferrol",0.9006428988895383,59
+"Italy, Catania",0.9005805515239478,53
+"Norway, Drammen",0.9,5
+"Norway, Trondheim",0.9,5
+"Norway, Maaloy",0.9,5
+"Norway, Brevik",0.9,5
+"Norway, Fredrikstad",0.9,5
+"Dominican Republic, Manzanillo (DO)",0.9,5
+"Bahamas, Freeport (BS)",0.8999412455934195,185
+"Honduras, Puerto Cortes",0.8995765275257108,58
+"Indonesia, Makassar",0.8993506493506493,56
+"Japan, Kawasaki",0.8992056676685273,137
+"Brazil, Rio Grande",0.8990068280571074,180
+"Sweden, Helsinborg",0.8989952406134321,62
+"Nigeria, Onne",0.898989898989899,55
+"Japan, Mizushima",0.8985507246376812,138
+"United Kingdom, Portsmouth (GB)",0.8984962406015038,57
+"Malaysia, Bintulu",0.897979797979798,100
+"India, Mumbai",0.8977616454930429,58
+"Portugal, Lisbon",0.8974831184775937,181
+"Japan, Tokuyama",0.8973693319487712,108
+"Japan, Tomakomai",0.8973693319487712,108
+"Japan, Hiroshima",0.8973179216698463,134
+"Japan, Sendai",0.8964917825537294,113
+"Finland, Kotka",0.8963963963963963,37
+"Spain, Huelva",0.8959899749373433,57
+"Chile, San Antonio (CL)",0.8958157227387996,169
+"Russian Federation, Kaliningrad",0.8947368421052632,38
+"Denmark, Aarhus",0.8946044171093095,147
+"Bahrain, Bahrain",0.8940493468795355,53
+"Uruguay, Montevideo",0.8933325748094209,188
+"Philippines, Batangas",0.8930817610062893,54
+"Spain, Puerto Del Rosario",0.8923829489867225,54
+"Malaysia, Kuching",0.8901754385964912,76
+"United Kingdom, Dover",0.8888888888888888,36
+"United Kingdom, Dagenham",0.8888888888888888,36
+"Nigeria, Apapa",0.8883861236802413,52
+"Thailand, Songkhla",0.8879892037786775,39
+"New Caledonia, Noumea",0.8878048780487805,41
+"Thailand, Sahathai",0.887624466571835,38
+"United Kingdom, Aberdeen",0.8871415356151712,47
+"Viet Nam, Chu Lai",0.8868852459016393,61
+"Denmark, Fredericia",0.8865248226950354,48
+"Turkiye, Yarimca",0.8862164662349676,47
+"Indonesia, Belawan",0.8861236802413273,52
+"Ukraine, Yuzhny",0.8859357696566998,43
+"Netherlands (Kingdom of the), Botlek",0.8857142857142857,36
+"French Polynesia, Papeete",0.8850174216027874,42
+"China, Huangpu",0.8846970439327128,157
+"United States, West Palm Beach",0.8842805939580133,63
+"United States, Gulfport",0.884180790960452,60
+"Republic of Korea, Kunsan (Gunsan)",0.8838612368024132,52
+"France, Rouen",0.8838612368024132,52
+"Japan, Naha",0.8832323232323233,100
+"Costa Rica, Caldera",0.8830769230769231,26
+"Spain, Vigo",0.8824985717006284,178
+"China, Jiangyin",0.8824685534591195,160
+"Pakistan, Port Qasim",0.8814257866889446,190
+"Argentina, Buenos Aires",0.8805020826297422,189
+"Panama, Rodman",0.879166405122089,179
+"Mozambique, Nacala",0.8787878787878788,12
+"Australia, Townsville",0.8784313725490196,51
+"United States, Port Hueneme",0.8781420765027322,61
+"United States, Portland (US-OR)",0.8781420765027322,61
+"Panama, Colon",0.8780881440099317,180
+"India, Tuticorin",0.8774836539071923,178
+"Japan, Hososhima",0.8773625429553265,97
+"United States, Wilmington (US-DE)",0.8771929824561403,58
+"Ukraine, Chornomorsk",0.8770053475935828,34
+"Japan, Shibushi",0.8767319636884854,92
+"India, Cochin",0.8756602513508591,182
+"Mexico, Lazaro Cardenas",0.8754729962160303,171
+"Togo, Lome",0.8752396288628173,162
+"Malaysia, Tawau",0.875,64
+"South Africa, Cape Town",0.8747372845733501,183
+"United States, Camden",0.87468671679198,57
+"India, Pipavav",0.8738365459676936,183
+"Mozambique, Beira",0.8719211822660099,29
+"Malaysia, Labuan",0.8717948717948718,52
+"Dominican Republic, Puerto Plata",0.8712121212121212,33
+"Panama, Cristobal",0.8709907341411262,184
+"Finland, Helsinki",0.8709677419354839,32
+"United States, Port Manatee",0.8696969696969697,45
+"Panama, Almirante",0.8695121951219512,41
+"Cameroon, Kribi",0.8693244739756367,43
+"Portugal, Praia da Vitoria",0.8692307692307693,40
+"Portugal, Ponta Delgada",0.8692307692307693,40
+"Canada, Saint John",0.8687943262411347,48
+"Japan, Fukuyama",0.8670323928944619,88
+"Egypt, El Sokhna",0.8666285786834254,178
+"Brazil, Vitoria",0.8649398704902868,47
+"Brazil, Macapa",0.8649398704902868,47
+"Argentina, Puerto Madryn",0.864367816091954,30
+"Spain, Santa Cruz de la Palma",0.8634146341463415,41
+"Canada, Halifax",0.8615837696335078,192
+"Japan, Yokkaichi",0.8608051135590915,172
+"Mexico, Altamira",0.8605427721449821,182
+"Japan, Niigata",0.8602983362019506,84
+"Turkiye, Mardas",0.8598484848484849,33
+"France, La Pallice",0.8587301587301587,36
+"Gabon, Port Gentil",0.8571428571428571,14
+"Spain, Seville",0.8556149732620321,34
+"France, Brest",0.8556005398110661,39
+"Germany, Emden",0.8551724137931035,30
+"United Arab Emirates, Ajman",0.8548780487804878,41
+"Philippines, Subic Bay",0.8545454545454545,45
+"United States, Vancouver (US)",0.8536585365853658,42
+"Brazil, Paranagua",0.8519728820172657,203
+"Japan, Chiba",0.8506978253813697,79
+"Japan, Kanazawa",0.8506978253813697,79
+"Oman, Duqm",0.8505747126436781,30
+"Turkiye, Izmir",0.8500080123925005,194
+"Italy, Taranto",0.8498498498498499,37
+"Turkiye, Samsun",0.8497536945812808,29
+"Turkiye, Yilport",0.8497536945812808,29
+"United Kingdom, Tyne",0.8497536945812808,29
+"Japan, Sakaiminato",0.8490384615384615,65
+"Germany, Rostock",0.8472906403940886,29
+"Japan, Matsuyama",0.8465189873417721,80
+"Japan, Oita",0.8465189873417721,80
+"New Zealand, Timaru",0.8461538461538461,40
+"Turkiye, Tekirdag",0.8452812597120066,197
+"Libya, Khoms",0.8444444444444444,10
+"Italy, Trieste",0.8442666926791201,203
+"United States, Panama City",0.841025641025641,40
+"Japan, Akita",0.8397337429595494,63
+"Qatar, Hamad",0.8380938980348014,207
+"Italy, Marina di Carrara",0.8378378378378378,38
+"Japan, Takamatsu",0.8375219170075979,59
+"Oman, Sohar",0.8367068233916988,203
+"Bahamas, Nassau",0.8366666666666667,25
+"Suriname, Paramaribo",0.8366666666666667,25
+"Norway, Tananger",0.8366666666666667,25
+"Spain, Bilbao",0.8339128754950256,204
+"Timor-Leste, Dili",0.8333333333333334,4
+"Saint Kitts and Nevis, Basseterre",0.8333333333333334,4
+"Saint Vincent and the Grenadines, Campden Park",0.8333333333333334,4
+"Croatia, Split",0.8333333333333334,4
+"Comoros, Mutsamudu",0.8333333333333334,4
+"Comoros, Moroni",0.8333333333333334,4
+"Tunisia, Bizerta",0.8333333333333334,4
+"Tunisia, Sfax",0.8333333333333334,4
+"Madagascar, Mahajanga",0.8333333333333334,4
+"Ireland, Waterford",0.8333333333333334,4
+"Northern Mariana Islands, Saipan Island",0.8333333333333334,4
+"Antigua and Barbuda, St John's (AG)",0.8333333333333334,4
+"Iceland, Reydharfjordur",0.8333333333333334,4
+"British Virgin Islands, Tortola",0.8333333333333334,4
+"Canada, Toronto",0.8333333333333334,4
+"Indonesia, Batam Island",0.8333333333333334,4
+"Russian Federation, Petropavlovsk",0.8333333333333334,4
+"Tunisia, Tunis",0.8333333333333334,4
+"Indonesia, Benete Bay",0.8333333333333334,4
+"Faroe Islands, Torshavn",0.8333333333333334,4
+"Sweden, Gavle",0.8326585695006747,39
+"Japan, Imari",0.8324258923169994,58
+"Japan, Iwakuni",0.8322033898305085,60
+"Japan, Toyama Shinko",0.8322033898305085,60
+"Poland, Gdansk",0.8318681318681319,196
+"Israel, Ashdod",0.8306979951726516,202
+"New Zealand, Wellington",0.8303303303303303,37
+"Gabon, Libreville",0.8285714285714286,15
+"Cote d'Ivoire, San Pedro (CI)",0.8273273273273273,37
+"Italy, Naples",0.8262474367737526,210
+"United States, Everett (US-WA)",0.8250355618776671,38
+"United States, Chester",0.8250355618776671,38
+"Japan, Iyomishima",0.8245981830887491,54
+"Ghana, Tema",0.8238794322782031,203
+"Philippines, Dadiangas",0.8236130867709816,38
+"Lebanon, Beirut",0.8193184382757842,211
+"Libya, Tripoli (LY)",0.8187134502923976,19
+"New Zealand, Port Chalmers",0.8183908045977012,30
+"Republic of Korea, Mokpo",0.8183183183183184,37
+"India, Mormugao",0.8172043010752689,31
+"Indonesia, Surabaya",0.8170651235977869,199
+"Germany, Travemunde",0.8153846153846154,26
+"Sweden, Norrkoping",0.8150537634408602,31
+"Indonesia, Bitung",0.8148148148148148,28
+"Philippines, Iloilo",0.8148148148148148,28
+"Equatorial Guinea, Malabo",0.8142857142857143,21
+"Japan, Hachinoe",0.8133333333333334,51
+"India, Chennai",0.8124401913875599,210
+"Portugal, Canical",0.8123076923076923,26
+"Mexico, Veracruz",0.8118729096989966,208
+"United States, Corpus Christi",0.8104838709677419,32
+"United States, Brunswick",0.8104838709677419,32
+"Jamaica, Kingston (JM)",0.810247697397836,212
+"Japan, Maizuru",0.8097165991902834,39
+"Japan, Hitachi",0.8097165991902834,39
+"Japan, Onahama",0.8097165991902834,39
+"Japan, Naoetsu",0.8097165991902834,39
+"Japan, Mishima, Kawanoe",0.8097165991902834,39
+"Japan, Toyohashi",0.8097165991902834,39
+"Dominican Republic, Caucedo",0.809705585538151,214
+"Mexico, Manzanillo (MX)",0.8096705925653294,209
+"Japan, Tokushima",0.8095238095238095,42
+"Viet Nam, Da Nang",0.807286432160804,200
+"Turkiye, Iskenderun",0.8063601736203384,213
+"China, Taicang",0.8039365452408931,185
+"United States, Beaumont",0.803076923076923,26
+"Mexico, Mazatlan",0.803076923076923,26
+"Algeria, Skikda",0.803030303030303,12
+"India, Mangalore",0.8024193548387096,32
+"Algeria, Bejaia",0.8021978021978022,14
+"United Arab Emirates, Abu Dhabi",0.8003565062388592,34
+"Japan, Tsuruga",0.8003003003003003,37
+"United States, Mobile",0.800261643118786,196
+"Sweden, Stockholm",0.8,25
+"Japan, Imabari",0.8,40
+"Norway, Floro",0.8,6
+"Norway, Larvik",0.8,6
+"Japan, Sakata",0.798469387755102,49
+"Japan, Ishikariwan Shinko",0.798469387755102,49
+"United Arab Emirates, Ruwais",0.7980295566502463,29
+"India, Ennore",0.7980295566502463,29
+"United States, San Diego",0.7978494623655914,31
+"Libya, Benghazi",0.7973856209150327,18
+"Colombia, Buenaventura",0.7973203618364909,217
+"Turkiye, Izmit Korfezi",0.797075949897365,219
+"Fiji, Suva",0.7965367965367965,22
+"Italy, Bari",0.7955665024630542,29
+"Republic of Korea, Pyeongaek",0.7954022988505747,30
+"Canada, Vancouver (CA)",0.7951868919610855,217
+"Turkiye, Gemlik",0.7930676629306767,220
+"Ireland, Cork",0.7922077922077922,22
+"Japan, Omaezaki",0.790009250693802,47
+"United States, Eastport",0.79,25
+"United States, Kodiak",0.79,25
+"United States, Anchorage",0.79,25
+"Japan, Ube",0.7899159663865546,35
+"Japan, Kitakyushu/Hibiki",0.7898936170212766,48
+"Italy, Trapani",0.7898550724637681,24
+"Australia, Sydney",0.7863942621169311,215
+"Portugal, Porto Santo",0.7857142857142857,8
+"Venezuela (Bolivarian Rep. of), Maracaibo",0.7857142857142857,8
+"Greece, Heraklion",0.7857142857142857,8
+"Venezuela (Bolivarian Rep. of), Guanta",0.7857142857142857,8
+"Greece, Volos",0.7857142857142857,8
+"Guinea, Conakry",0.7857142857142857,8
+"South Africa, Durban",0.7836723254324152,224
+"United States, Morehead City",0.7832512315270936,29
+"Denmark, Copenhagen",0.782608695652174,24
+"Portugal, Leixoes",0.7824731301126151,234
+"Israel, Haifa",0.7816426291762615,223
+"Argentina, Rosario",0.780952380952381,21
+"Fiji, Lautoka",0.780952380952381,21
+"Latvia, Riga",0.780952380952381,21
+"Norway, Bergen",0.780952380952381,21
+"Brazil, Fortaleza",0.7789855072463768,24
+"El Salvador, Acajutla",0.7777777777777778,10
+"Seychelles, Port Victoria",0.7777777777777778,10
+"Denmark, Aalborg",0.7777777777777778,28
+"Nicaragua, Corinto",0.7777777777777778,10
+"Japan, Yatsushiro",0.7771836007130125,34
+"India, Hazira",0.7767063492063492,225
+"Saudi Arabia, Jubail",0.7765855221012171,224
+"China, Yangpu",0.7761765975820379,193
+"Australia, Brisbane",0.7759358288770053,221
+"Netherlands (Kingdom of the), Vlissingen",0.7747565813198701,236
+"Japan, Hibikishinko",0.7727272727272727,33
+"Algeria, Oran",0.7720588235294118,17
+"Equatorial Guinea, Bata",0.7720588235294118,17
+"Algeria, Annaba",0.7720588235294118,17
+"Brazil, Imbituba",0.7707509881422925,23
+"South Africa, Richards Bay",0.7707509881422925,23
+"Ecuador, Guayaquil",0.7695216560757865,227
+"Indonesia, Panjang",0.7681159420289855,24
+"United States, Stockton",0.766798418972332,23
+"United States, Galveston",0.766798418972332,23
+"Tonga, Nukualofa",0.7666666666666667,16
+"Aruba, Oranjestad",0.7666666666666667,16
+"Australia, Darwin",0.7663817663817664,27
+"China, Quanzhou",0.766306278869093,199
+"Ghana, Takoradi",0.7655913978494624,31
+"China, Yantai",0.7646231155778894,200
+"China, Rizhao",0.7646231155778894,200
+"Papua New Guinea, Port Moresby",0.7634408602150538,31
+"Barbados, Bridgetown",0.7631578947368421,20
+"Guyana, Georgetown (GY)",0.7631578947368421,20
+"Syrian Arab Republic, Latakia",0.7631578947368421,20
+"Norway, Aalesund",0.7631578947368421,20
+"Portugal, Sines",0.7629322268326417,241
+"United Kingdom, Liverpool (GB)",0.7628847070907157,234
+"Kuwait, Shuwaikh",0.7581699346405228,18
+"Kuwait, Shuaiba",0.7578947368421053,20
+"Finland, Rauma",0.7578947368421053,20
+"China, Fuqing",0.7571718342509418,204
+"Spain, Villagarcia",0.7532467532467533,22
+"Panama, Coco Solo",0.7532467532467533,22
+"Malaysia, Penang",0.7518094198945263,235
+"Pakistan, Karachi",0.7498257839721254,246
+"Egypt, Damietta",0.7391422643947897,243
+"Jamaica, Montego Bay",0.7391304347826086,23
+"Samoa, Apia",0.7368421052631579,19
+"Curacao, Willemstad",0.7368421052631579,19
+"Norway, Oslo",0.7368421052631579,19
+"Argentina, Zarate",0.7368421052631579,19
+"Norway, Kristiansand",0.7352941176470589,17
+"Haiti, Port-au-Prince",0.7352941176470589,17
+"India, New Mangalore",0.7333333333333333,21
+"Malaysia, Sandakan",0.7333333333333333,25
+"Philippines, Manila",0.7293058085407812,244
+"United States, Tacoma",0.7289181406828465,221
+"Mexico, Tampico",0.7285714285714285,21
+"Turkiye, Antalya",0.7285714285714285,21
+"Angola, Lobito",0.7285714285714285,21
+"Iceland, Reykjavik",0.7272727272727273,11
+"Dominica, Roseau",0.7272727272727273,11
+"Vanuatu, Port Vila",0.7272727272727273,11
+"Grenada, St George's",0.7272727272727273,11
+"New Zealand, Marsden Point",0.7272727272727273,22
+"Poland, Swinoujscie",0.7272727272727273,11
+"Croatia, Ploce",0.7272727272727273,11
+"Sweden, Oxelosund",0.7238095238095238,21
+"Sweden, Halmstad",0.7238095238095238,21
+"Germany, Wilhelmshaven",0.7230759501675836,252
+"Panama, Balboa",0.7228591786500842,249
+"Brunei Darussalam, Muara",0.7222222222222222,9
+"Guam, Apra",0.7222222222222222,9
+"Myanmar, Thilawa",0.7222222222222222,9
+"Bulgaria, Bourgas",0.7222222222222222,9
+"Estonia, Tallinn",0.7222222222222222,9
+"Haiti, Laffiteau",0.7222222222222222,9
+"Marshall Islands, Majuro",0.7222222222222222,9
+"Australia, Melbourne",0.7203186201902505,247
+"Indonesia, Medan",0.7142857142857143,7
+"Saint Lucia, Port Castries",0.7142857142857143,7
+"Portugal, Figueira da Foz",0.7142857142857143,7
+"Indonesia, Palembang",0.7142857142857143,21
+"Portugal, Praia da Graciosa",0.7142857142857143,7
+"Indonesia, Balikpapan",0.7142857142857143,21
+"Madagascar, Toamasina",0.7142857142857143,7
+"Sweden, Vasteras",0.7142857142857143,7
+"Peru, Callao",0.7140625,256
+"Brazil, Santos",0.709893970763536,253
+"Italy, Leghorn",0.7093227091633466,251
+"Turkiye, Aliaga (Nemrut)",0.7080481927710843,250
+"Morocco, Casablanca",0.7061214939603989,262
+"Solomon Islands, Honiara",0.7058823529411765,18
+"Belgium, Zeebrugge",0.7035046035046035,260
+"Sweden, Karlstad",0.7,5
+"Sierra Leone, Freetown",0.7,5
+"Portugal, Flores",0.7,5
+"Philippines, Dumaguete",0.7,5
+"Portugal, Vila do Porto",0.7,5
+"Philippines, Bacolod",0.7,5
+"Russian Federation, Magadan",0.7,5
+"Yemen, Aden",0.7,5
+"Maldives, Male",0.7,5
+"Mauritania, Nouadhibou",0.7,5
+"France, Sete",0.7,20
+"Indonesia, Gorontalo",0.7,5
+"Indonesia, Kupang",0.7,5
+"Indonesia, Banjarmasin",0.7,5
+"Gambia, Banjul",0.7,5
+"Montenegro, Bar",0.7,5
+"Georgia, Poti",0.7,5
+"Namibia, Walvis Bay",0.6951566951566952,27
+"Denmark, Esbjerg",0.6947368421052632,20
+"United States, Wilmington (US-NC)",0.6944693237796686,232
+"Indonesia, Pontianak",0.6928104575163399,18
+"American Samoa, Pago Pago",0.6923076923076923,14
+"United Kingdom, Tilbury",0.692040392040392,260
+"Japan, Sakai",0.6866666666666666,25
+"Japan, Kashima",0.6866096866096866,27
+"Japan, Otake",0.6866096866096866,27
+"Japan, Muroran",0.6866096866096866,27
+"France, Dunkirk",0.6851629502572899,265
+"Saudi Arabia, Dammam",0.6830760434534019,265
+"Venezuela (Bolivarian Rep. of), Puerto Cabello",0.6818181818181818,12
+"Portugal, Horta",0.6818181818181818,12
+"Russian Federation, Ust Luga",0.6818181818181818,12
+"Germany, Cuxhaven",0.6783625730994152,19
+"India, Port Blair",0.6783625730994152,19
+"Netherlands (Kingdom of the), Ijmuiden",0.6783625730994152,19
+"India, Paradip",0.6783625730994152,19
+"China, Yingkou",0.6772161681737383,228
+"Poland, Szczecin",0.672514619883041,19
+"Spain, Almeria",0.672514619883041,19
+"Italy, Savona",0.672514619883041,19
+"Sweden, Sodertalje",0.672514619883041,19
+"France, Radicatel",0.6691176470588235,17
+"Portugal, Velas",0.6691176470588235,17
+"New Zealand, Nelson",0.6684210526315789,20
+"Australia, Geelong",0.6666666666666666,3
+"Bulgaria, Varna",0.6666666666666666,3
+"Estonia, Paldiski",0.6666666666666666,3
+"Sao Tome and Principe, Sao Tome",0.6666666666666666,3
+"Liberia, Monrovia",0.6666666666666666,3
+"Denmark, Skagen",0.6666666666666666,10
+"Iran (Islamic Republic of), Bandar Assaluyeh",0.6666666666666666,3
+"Denmark, Hundested",0.6666666666666666,10
+"Iran (Islamic Republic of), Bushehr",0.6666666666666666,3
+"Sweden, Pitea",0.6666666666666666,10
+"Argentina, Ushuaia",0.6666666666666666,3
+"Venezuela (Bolivarian Rep. of), El Guamache",0.6666666666666666,3
+"Mexico, Puerto Morelos",0.6666666666666666,3
+"Colombia, Leticia",0.6666666666666666,10
+"Colombia, Tolu",0.6666666666666666,10
+"Australia, Dampier",0.6666666666666666,3
+"Namibia, Luderitz",0.6666666666666666,3
+"Iran (Islamic Republic of), Bandar Imam Khomeini",0.6666666666666666,3
+"Sweden, Ahus",0.6666666666666666,10
+"Denmark, Grenaa",0.6666666666666666,10
+"Pakistan, Gwadar",0.6617647058823529,17
+"Portugal, Pico",0.6571428571428571,15
+"Italy, La Spezia",0.6564505025471569,270
+"Indonesia, Jakarta",0.6549132157988247,271
+"Viet Nam, Nghi Son",0.6544117647058824,17
+"Malta, Marsaxlokk",0.6532493204843094,285
+"United States, Philadelphia",0.651855421686747,250
+"Japan, Moji",0.6502588400456261,262
+"Japan, Shimizu",0.6502588400456261,262
+"Japan, Hakata",0.6502588400456261,262
+"Angola, Namibe",0.6428571428571429,8
+"South Africa, East London",0.6428571428571429,8
+"Saudi Arabia, King Abdullah",0.6426390045682845,282
+"Thailand, Phuket",0.6410256410256411,13
+"Sudan, Port Sudan",0.6410256410256411,13
+"Venezuela (Bolivarian Rep. of), La Guaira",0.6410256410256411,13
+"Cuba, Mariel",0.6410256410256411,13
+"Mauritania, Nouakchott",0.6410256410256411,13
+"Norway, Haugesund",0.6410256410256411,13
+"United Kingdom, Poole",0.6410256410256411,13
+"Russian Federation, Bronka",0.6410256410256411,13
+"Egypt, Alexandria",0.6408470255672497,282
+"Saudi Arabia, Yanbu",0.6405228758169934,18
+"Italy, Olbia",0.6405228758169934,18
+"Germany, Brake",0.6405228758169934,18
+"United States, Portland (US-ME)",0.6405228758169934,18
+"Canada, Corner Brook",0.6339869281045751,18
+"Morocco, Nador",0.625,16
+"Spain, Marin",0.625,16
+"United Kingdom, Fowey",0.625,16
+"France, Bassens",0.625,16
+"Thailand, Sriracha",0.625,16
+"Spain, Melilla",0.625,16
+"Spain, Santander",0.625,16
+"France, La Rochelle",0.625,16
+"Japan, Kochi",0.6190476190476191,21
+"Japan, Aburatsu",0.6190476190476191,21
+"Spain, Las Palmas",0.6178650852483321,285
+"Indonesia, Padang",0.6166666666666667,16
+"United Arab Emirates, Umm al Qaiwain",0.6166666666666667,16
+"Thailand, Bangkok",0.6157730888965756,295
+"Oman, Salalah",0.6130431835129821,298
+"Turkiye, Mersin",0.6088056317861831,290
+"Sweden, Oskarshamn",0.6043956043956044,14
+"France, Port Vendres",0.6043956043956044,14
+"Panama, Manzanillo (PA)",0.6013781957756279,299
+"Turkiye, Bandirma",0.6,6
+"Russian Federation, Korsakov",0.6,6
+"Turkiye, Ambarli",0.5988700564971752,295
+"United States, Jacksonville",0.5963926752030841,270
+"United States, Seattle",0.5963926752030841,270
+"Qatar, Mesaieed",0.5955882352941176,17
+"United States, Baltimore",0.5907043629259822,272
+"Japan, Kumamoto",0.5882352941176471,17
+"Japan, Otaru",0.5882352941176471,17
+"Peru, Matarani",0.5882352941176471,17
+"Japan, Nagasaki",0.5882352941176471,17
+"Indonesia, Pantoloan",0.5833333333333334,9
+"China, Da chan Bay",0.5803418803418804,261
+"Colombia, Puerto Bolivar (CO)",0.5757575757575758,12
+"Denmark, Kalundborg",0.5757575757575758,12
+"Sweden, Umea",0.5757575757575758,12
+"Sweden, Sundsvall",0.5757575757575758,12
+"United Kingdom, Scrabster",0.5757575757575758,12
+"United Kingdom, Thamesport",0.5757575757575758,12
+"United Kingdom, Blyth",0.5757575757575758,12
+"Sweden, Varberg",0.5757575757575758,12
+"Panama, Panama",0.5757575757575758,12
+"Nigeria, Port Harcourt",0.5757575757575758,12
+"Malaysia, Pasir Gudang",0.5736283260713229,308
+"United States, Cleveland",0.5714285714285714,15
+"Italy, Palermo",0.5714285714285714,15
+"Peru, Ilo",0.5714285714285714,15
+"Belgium, Ghent",0.5714285714285714,15
+"Italy, Cagliari",0.5714285714285714,15
+"Netherlands (Kingdom of the), Terneuzen",0.5714285714285714,15
+"Germany, Kiel",0.5714285714285714,15
+"Italy, Pozzuoli",0.5714285714285714,15
+"United States, Miami",0.5661391686227001,282
+"Italy, Gioia Tauro",0.5487960707582957,317
+"Republic of Korea, Ulsan",0.5432632398753894,321
+"United States, Port Everglades",0.5423835063035453,294
+"China, Fuzhou",0.5417499935069995,278
+"Mexico, Guaymas",0.5416666666666666,16
+"Australia, Newcastle",0.5416666666666666,16
+"Mexico, Puerto Chiapas",0.5416666666666666,16
+"Japan, Wakayama",0.5416666666666666,16
+"Japan, Mitajiri",0.5416666666666666,16
+"Brazil, Natal",0.5416666666666666,16
+"Papua New Guinea, Madang",0.5416666666666666,16
+"United Arab Emirates, Khalifa",0.5384894698620188,324
+"United States, Fernandina",0.5384615384615384,13
+"United States, Gloucester City",0.5384615384615384,13
+"Colombia, Cartagena (CO)",0.5333882632976289,331
+"Canada, Argentia",0.5238095238095238,7
+"Canada, Squamish",0.5238095238095238,7
+"Viet Nam, Vung Tau",0.5223856149674225,332
+"France, Fos",0.51610200555061,339
+"United States, New Orleans",0.514925533054752,306
+"United Kingdom, Felixstowe",0.5120749492006977,334
+"China, Shantou",0.5112454082237232,291
+"United Kingdom, Southampton",0.5061290094672884,337
+"Indonesia, Ambon",0.5054945054945055,14
+"New Zealand, Bluff Harbour",0.5054945054945055,14
+"Philippines, Zamboanga",0.5054945054945055,14
+"Australia, Burnie",0.5054945054945055,14
+"Indonesia, Samarinda",0.5054945054945055,14
+"Colombia, San Andres",0.5,4
+"Australia, Port Kembla",0.5,4
+"Mexico, Coatzacoalcos",0.5,4
+"Egypt, Port Said",0.4997016350399809,343
+"Indonesia, Sorong",0.4909090909090909,11
+"Angola, Soyo",0.4909090909090909,11
+"Mexico, Santa Rosalia",0.4909090909090909,11
+"Indonesia, Jayapura",0.4909090909090909,11
+"Saudi Arabia, Jeddah",0.4889214489214489,351
+"China, Qinzhou",0.47855910267471957,305
+"Japan, Senboku",0.47619047619047616,15
+"Turkiye, Trabzon",0.4642857142857143,8
+"Turkiye, Nemruth Bay",0.4642857142857143,8
+"Turkiye, Limas",0.4642857142857143,8
+"Peru, Iquitos",0.4642857142857143,8
+"India, Nhava Sheva",0.4545606745506294,363
+"India, Mundra",0.4514978172512419,365
+"Italy, Genoa",0.445430043833669,368
+"Greece, Piraeus",0.4416476283724978,384
+"United States, Long Beach",0.4408129166453549,343
+"Japan, Osaka",0.44055834624352536,358
+"United States, Los Angeles",0.4250418490857584,353
+"United Kingdom, London Gateway",0.4186797658300249,386
+"Australia, Port Hedland",0.4166666666666667,9
+"United States, Oakland",0.4068809977900887,364
+"Mexico, Tuxpan",0.4,5
+"Japan, Nagoya",0.3964588772845953,384
+"United States, Charleston",0.39561448240693525,371
+"Papua New Guinea, Rabaul",0.3956043956043956,14
+"United States, Houston",0.3821948597674191,379
+"United States, Norfolk",0.37933416217709626,381
+"Viet Nam, Haiphong",0.3790546802594995,416
+"Australia, Port Botany",0.37777777777777777,10
+"Turkiye, Eregli",0.37777777777777777,10
+"Canada, New Westminster",0.37777777777777777,10
+"Malaysia, Sibu",0.37777777777777777,10
+"Brazil, Sao Luis",0.37777777777777777,10
+"Turkiye, Derince",0.37777777777777777,10
+"Turkiye, Diliskelesi",0.37777777777777777,10
+"Australia, Bell Bay",0.37777777777777777,10
+"Canada, St John's (CA)",0.37777777777777777,10
+"Japan, Kobe",0.3711654135338346,400
+"Spain, Barcelona",0.36941394955217566,413
+"China, Lianyungang",0.36439318257500075,364
+"China, Taiwan Province of, Taipei",0.3592263367132711,367
+"Republic of Korea, Incheon",0.3563157610748395,431
+"Germany, Bremerhaven",0.35290874860881416,439
+"Viet Nam, Ho Chi Minh City",0.34834253856315206,439
+"Morocco, Tanger Med",0.3478697043568985,447
+"Ecuador, Manta",0.34545454545454546,11
+"Spain, Algeciras",0.3417588148274284,434
+"France, Le Havre",0.34138903100891843,447
+"Japan, Tokyo",0.3408494782226925,422
+"Thailand, Laem Chabang",0.3368421052631579,456
+"United States, Savannah",0.3329935125115848,416
+"China, Taiwan Province of, Keelung",0.32116892558550136,393
+"United States, New York/New Jersey",0.31952369957449617,427
+"Australia, Devonport",0.3181818181818182,12
+"Papua New Guinea, Lihir Is",0.3181818181818182,12
+"Papua New Guinea, Kimbe",0.3181818181818182,12
+"Peru, Pisco",0.3181818181818182,12
+"China, Taiwan Province of, Taichung",0.31717171717171716,396
+"Spain, Valencia",0.31028010940299916,461
+"United Arab Emirates, Jebel Ali",0.3088632192594192,472
+"Papua New Guinea, Motukea Island",0.2948717948717949,13
+"Japan, Miike",0.2948717948717949,13
+"Republic of Korea, Kwangyang (Gwangyang)",0.2923078223101038,487
+"Sri Lanka, Colombo",0.2906826347305389,501
+"Malaysia, Tanjung Pelepas",0.2891142607755933,491
+"Japan, Yokohama",0.28824291661688617,467
+"Germany, Hamburg",0.24629654614139235,545
+"China, Dalian",0.22139563065944054,488
+"Belgium, Antwerp",0.20590362166364906,607
+"China, Xingang",0.1812980717148738,544
+"Netherlands (Kingdom of the), Rotterdam",0.17535414660981982,661
+"China, Nansha",0.17521755309078801,554
+"Malaysia, Port Klang",0.17258608485655993,658
+"China, Yantian",0.1530034235916589,595
+"China, Xiamen",0.15106001641531874,599
+"China, Taiwan Province of, Kaohsiung",0.14189814451746474,619
+"Republic of Korea, Pusan",0.1377208060563947,740
+"China, Shekou",0.13517474353560693,635
+"Singapore, Singapore",0.13250404897750717,772
+"China, Qingdao",0.1284998068097217,652
+"China, Hong Kong SAR, Hong Kong",0.12042274945877664,674
+"China, Ningbo",0.10788013930693226,713
+"China, Shanghai",0.09782026659431826,749
+"Norway, Molde",0.0,1
+"Nigeria, Lekki",0.0,1
+"Philippines, Polloc",0.0,1
+"Norway, Sunndalsora",0.0,1
+"Papua New Guinea, Alotau",0.0,1
+"Philippines, Puerto Princesa",0.0,1
+"Papua New Guinea, Buka",0.0,1
+"New Caledonia, Prony",0.0,1
+"Papua New Guinea, Wewak",0.0,8
+"Norway, Egersund",0.0,1
+"Cabo Verde, Porto Praia",0.0,1
+"Russian Federation, Dudinka",0.0,1
+"Saint Kitts and Nevis, Charlestown",0.0,1
+"Iraq, Abu al Fulus",0.0,1
+"Chile, Punta Arenas",0.0,3
+"Indonesia, Bengkulu",0.0,1
+"Iceland, Vestmannaeyjar",0.0,1
+"Iceland, Grundarfjordur, Sanafellness",0.0,1
+"British Virgin Islands, Virgin Gorda",0.0,1
+"Haiti, Cap Haitien",0.0,1
+"Guinea-Bissau, Bissau",0.0,1
+"Georgia, Batumi",0.0,1
+"El Salvador, San Salvador",0.0,1
+"Cabo Verde, Mindelo",0.0,1
+"Madagascar, Antsiranana",0.0,1
