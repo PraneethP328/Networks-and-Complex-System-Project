@@ -50,7 +50,6 @@ View the interactive analysis: [https://PraneethP328.github.io/Networks-and-Comp
 - **Strait of Hormuz**: $0.853T annual trade
 - **Strait of Malacca**: $0.691T annual trade
 - **Turkish Straits**: $0.180T annual trade
-- **Total World Trade at Risk**: $1.724T (5.75% of global trade)
 
 ## 📊 Visualizations
 
