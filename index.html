@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Maritime Trade Network Analysis</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        nav .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.95;
+        }
+
+        .hero .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+            padding: 2rem 0;
+            border-top: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .stat-item h3 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        .section {
+            background: white;
+            margin-bottom: 3rem;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .section h3 {
+            font-size: 1.5rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #764ba2;
+        }
+
+        .section p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .grid {
+            display: grid;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .grid-2 {
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        }
+
+        .grid-1 {
+            grid-template-columns: 1fr;
+        }
+
+        .image-container {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 2px solid #e9ecef;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .image-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .image-caption {
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .data-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border-left: 4px solid #667eea;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .data-box h4 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #667eea30 0%, #764ba230 100%);
+            padding: 0.2rem 0.5rem;
+            border-radius: 3px;
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        thead {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        tbody tr:hover {
+            background: #f8f9fa;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .feature-list li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: #555;
+        }
+
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            nav ul {
+                gap: 1rem;
+            }
+            nav a {
+                padding: 0.3rem 0.5rem;
+                font-size: 0.9rem;
+            }
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .grid-3 {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+            .section {
+                padding: 1.5rem;
+            }
+            .section h2 {
+                font-size: 1.8rem;
+            }
+        }
+
+        .section {
+            animation: fadeInUp 0.6s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #backToTop {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            z-index: 999;
+            font-size: 1.5rem;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        #backToTop:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(102, 126, 234, 0.6);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .badge-alt {
+            background: #764ba2;
+        }
+
+        .badge-info {
+            background: #06b6d4;
+        }
+
+        .analysis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .analysis-item {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 2px solid #e9ecef;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .analysis-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+        }
+
+        .analysis-item img {
+            width: 100%;
+            height: auto;
+            max-height: 600px;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .analysis-text {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .findings-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border-left: 4px solid #667eea;
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+
+        .findings-box h4 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-globe"></i>
+                Maritime Trade Network
+            </div>
+            <ul>
+                <li><a href="#part1">Part 1</a></li>
+                <li><a href="#part2">Part 2</a></li>
+                <li><a href="#methodology">Methodology</a></li>
+                <li><a href="#conclusions">Conclusions</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="container">
+            <h1>Global Maritime Trade Network Analysis</h1>
+            <p>Complex Systems Analysis of Port Connectivity, Trade Flows, and Network Resilience</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>944</h3>
+                    <p>Ports Analyzed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>40,266</h3>
+                    <p>Trade Routes</p>
+                </div>
+                <div class="stat-item">
+                    <h3>2</h3>
+                    <p>Communities</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="part1" class="section">
+            <h2><i class="fas fa-anchor"></i> Part 1: Maritime Network Foundation</h2>
+            
+            <h3>Project Overview</h3>
+            <p>This comprehensive analysis examines the global maritime trade network through the lens of complex systems science. By combining Port Liner Shipping Connectivity Index (PLSCI) and Liner Shipping Bilateral Connectivity Index (LSBCI) datasets, we constructed a sophisticated network where ports serve as nodes and weighted edges represent bilateral trade relationships.</p>
+
+            <div class="data-box">
+                <h4><i class="fas fa-database"></i> Dataset Foundation</h4>
+                <p><strong>Primary Data Sources:</strong></p>
+                <ul class="feature-list">
+                    <li><strong>PLSCI Dataset:</strong> Port Liner Shipping Connectivity Index - measures individual port connectivity</li>
+                    <li><strong>LSBCI Dataset:</strong> Liner Shipping Bilateral Connectivity Index - captures bilateral relationships</li>
+                    <li><strong>Edge Weights:</strong> Calculated as geometric mean of PLSCI × LSBCI</li>
+                </ul>
+            </div>
+
+            <h3>Global Maritime Network Visualization</h3>
+            <div class="image-container">
+                <img src="praneeth_ncs_project/praneeth_og/visualizations/Maritime_Network_Static_Map.png" alt="Global Maritime Trade Network">
+                <div class="image-caption">
+                    <strong>Global Maritime Trade Network - Part 1 Analysis</strong><br>
+                    Top 10% Trade Connections by Strength
+                </div>
+            </div>
+
+            <h3>Centrality Analysis: Node Importance (Weighted Network)</h3>
+            <p>We analyzed weighted centrality measures using actual trade flow weights to identify influential ports. Unlike unweighted analysis, weighted metrics account for trade volume and connection strength:</p>
+            
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/Weighted_Eigenvector_Centrality_Top8.png" alt="Weighted Eigenvector Centrality" style="max-height: 500px;">
+                    <div class="image-caption">
+                        <strong>Weighted Eigenvector Centrality - Top Ports</strong><br>
+                        Measures importance based on high-volume connections to other well-connected ports. Identifies prestige hubs that dominate major trade corridors.
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/Weighted_Betweenness_Centrality_Top8.png" alt="Weighted Betweenness Centrality" style="max-height: 500px;">
+                    <div class="image-caption">
+                        <strong>Weighted Betweenness Centrality - Top Ports</strong><br>
+                        Measures ports controlling high-volume trade flows along shortest routes. Identifies strategic chokepoints and critical trade gateways.
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/Weighted_Closeness_Centrality_Top8.png" alt="Weighted Closeness Centrality" style="max-height: 500px;">
+                    <div class="image-caption">
+                        <strong>Weighted Closeness Centrality - Top Ports</strong><br>
+                        Measures how efficiently each port can access global markets through weighted trade routes. Identifies ports with the strongest market connectivity.
+                    </div>
+                </div>
+            </div>
+
+            <h3>Weighted Centrality Analysis: Key Insights</h3>
+            <p><strong>Global Trade Hub Hierarchy:</strong> Eigenvector centrality analysis reveals that Singapore and China's mega-ports (Shanghai, Ningbo) dominate as the world's prestige trade hubs - they are connected through massive high-volume trade flows to other equally important ports, creating the elite network core. <strong>European Gateway Role:</strong> The Netherlands (Rotterdam) and Belgium (Antwerp) emerge as critical betweenness leaders, functioning as essential bridges connecting European markets to Asian and Middle Eastern trade corridors. These ports control disproportionate trade flow volumes through their geographic position, making them indispensable intermediaries in global commerce. Together, Asian dominance in eigenvector centrality combined with European gateway importance in betweenness centrality reveals a bipolar global maritime architecture.</p>
+
+            <h3>Degree Distribution Analysis</h3>
+            <div class="grid grid-2">
+                <div class="image-container">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/Degree_Distribution_Normal.png" alt="Normal Scale">
+                    <div class="image-caption"><strong>Linear Scale</strong></div>
+                </div>
+                <div class="image-container">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/Degree_Distribution_LogBinned.png" alt="Log-Binned">
+                    <div class="image-caption"><strong>Log-Binned Scale</strong></div>
+                </div>
+            </div>
+
+            <h3>Power-Law Fitting & KS Distance Analysis</h3>
+            <p>To classify the degree distribution, we employed the Kolmogorov-Smirnov (KS) distance methodology. The KS distance measures the maximum vertical distance between the empirical cumulative distribution function (CDF) and theoretical models. We compared three candidate distributions: power-law (scale-free), log-normal, and Erdős-Rényi random. The model with the smallest KS distance provides the best statistical fit.</p>
+            
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/CCDF_TailOnly_Comparison.png" alt="CCDF Tail">
+                    <div class="image-caption">
+                        <strong>CCDF Analysis - Tail Region with Power-Law & Log-Normal</strong><br>
+                        Focus on high-degree ports demonstrates power-law behavior. The linear relationship on log-log axes validates the scale-free hypothesis for elite maritime hubs.
+                    </div>
+                </div>
+            </div>
+
+            <div class="data-box">
+                <h4><i class="fas fa-chart-line"></i> Maximum Likelihood Estimation (MLE) Results</h4>
+                <p><strong>Statistical Methodology:</strong> We used Maximum Likelihood Estimation (MLE), not linear regression, to derive power-law parameters. MLE provides optimal parameter estimates by maximizing the likelihood of observing the empirical data under the candidate model. This approach is theoretically superior to linear regression on log-log plots.</p>
+                <ul class="feature-list">
+                    <li><strong>Optimal k_min (minimum degree threshold):</strong> 199 connections</li>
+                    <li><strong>Power-law exponent (γ - gamma):</strong> 3.1590</li>
+                    <li><strong>Tail size (nodes in power-law regime):</strong> 144 ports</li>
+                </ul>
+                <p style="margin-top: 1rem; color: #555;"><strong>Interpretation:</strong> The exponent γ = 3.16 indicates a moderately heavy-tailed distribution. Only ~15% of ports (144 out of 944) exhibit strong scale-free behavior. These elite ports control disproportionate network traffic, confirming the hub-and-spoke structure of global maritime infrastructure.</p>
+            </div>
+
+            <div class="data-box">
+                <h4><i class="fas fa-chart-pie"></i> Kolmogorov-Smirnov (KS) Distance Comparison</h4>
+                <p><strong>What is KS Distance?</strong> The KS distance quantifies goodness-of-fit by measuring the maximum vertical distance between the empirical CDF and theoretical model CDF. A smaller KS distance indicates better alignment.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Distribution Model</th>
+                            <th>KS Distance</th>
+                            <th>Interpretation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Power-Law (Scale-Free)</strong></td>
+                            <td><span class="highlight">0.0775</span></td>
+                            <td><span class="badge">Best Fit ✓</span> Excellent agreement with empirical data</td>
+                        </tr>
+                        <tr>
+                            <td>Log-Normal</td>
+                            <td>0.1111</td>
+                            <td><span class="badge badge-alt">Acceptable</span> Moderate fit, statistically inferior</td>
+                        </tr>
+                        <tr>
+                            <td>ER (Poisson) Random</td>
+                            <td>0.5556</td>
+                            <td><span class="badge badge-info">Poor Fit ✗</span> Network is NOT random</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/CCDF_FullData_Comparison.png" alt="CCDF Analysis" style="max-height: 500px;">
+                    <div class="image-caption">
+                        <strong>Complementary CDF (CCDF) Analysis - Full Dataset</strong><br>
+                        Comparison of empirical degree distribution with three theoretical models (power-law, log-normal, random). The power-law model shows closest alignment with empirical data.
+                    </div>
+                </div>
+            </div>
+
+            <h3>Community Detection: 2-Community Partition</h3>
+            <p>Using weighted spectral clustering with the normalized Laplacian matrix, we identified 2 distinct geographic and economic communities:</p>
+
+            <div class="image-container">
+                <img src="praneeth_ncs_project/praneeth_og/visualizations/Community_Detection_World_Map.png" alt="Community Detection">
+                <div class="image-caption">
+                    <strong>Community Detection: Global Maritime Clusters</strong><br>
+                    Two communities identified using weighted spectral clustering showing regional maritime trade organization.
+                </div>
+            </div>
+
+            <div class="data-box">
+                <h4><i class="fas fa-chart-pie"></i> Weighted Spectral Clustering Methodology</h4>
+                <p><strong>Method:</strong> Spectral Clustering with Normalized Laplacian</p>
+                <ul class="feature-list">
+                    <li><strong>Weighted Adjacency:</strong> Built from bilateral connectivity indices accounting for trade volume</li>
+                    <li><strong>Normalized Laplacian:</strong> L = I - D^(-1/2) * A * D^(-1/2)</li>
+                    <li><strong>Eigenvector Computation:</strong> First 2 eigenvectors for bipartition</li>
+                    <li><strong>KMeans Clustering:</strong> Applied in eigenvector space</li>
+                    <li><strong>Hub Identification:</strong> Top 3 ports by weighted centrality within each community</li>
+                    <li><strong>Community-Specific Centrality:</strong> Eigenvector centrality scores computed within community context</li>
+                </ul>
+                <p style="margin-top: 1rem; font-size: 0.9rem;"><strong>Modularity Score: 0.1</strong> | <strong>Detection Method:</strong> Spectral partitioning with community-specific centrality scores</p>
+            </div>
+
+            <div class="data-box">
+                <h4><i class="fas fa-sitemap"></i> Community Structure Summary</h4>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Community</th>
+                            <th>Ports</th>
+                            <th>Focus</th>
+                            <th>Top Hub</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge">Community 0</span></td>
+                            <td>643 ports</td>
+                            <td>Asian-Pacific Hub Network</td>
+                            <td>Shanghai, China</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge badge-alt">Community 1</span></td>
+                            <td>301 ports</td>
+                            <td>European Gateway Network</td>
+                            <td>Le Havre, France</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p style="margin-top: 1rem; font-size: 0.9rem;"><i class="fas fa-info-circle"></i> <strong>Modularity: 0.1</strong> | <strong>Detection Method:</strong> Spectral partitioning with community-specific centrality scores</p>
+            </div>
+
+            <div class="data-box">
+                <h4><i class="fas fa-map-world"></i> Community Characteristics & Geographic Insight</h4>
+                <p><strong>Community 0 (Asian-Pacific Focus):</strong> Dominated by Shanghai, Singapore, and Pusan - the "Big Three" of global maritime trade. These mega-hubs concentrate East-West trade flows through the Strait of Malacca corridor. Shanghai's dominance reflects China's manufacturing export supremacy and container shipping volume. Singapore's central position in Southeast Asia makes it the transshipment hub for Asian intra-regional trade.</p>
+                <p><strong>Community 1 (European Gateway):</strong> Led by Le Havre (France), Piraeus (Greece), and Tanger Med (Morocco) - representing Europe's primary maritime entries. Le Havre serves as the North European gateway for Atlantic-Asia trade, while Piraeus connects Mediterranean commerce. Tanger Med functions as the critical link between Atlantic and Mediterranean trades, controlling straits and canal access.</p>
+                <p><strong>Network Structure:</strong> The clear geographic bifurcation confirms that maritime trade organizes into regional clusters. Asian ports concentrate intra-Asian and export-driven flows, while European ports specialize in Atlantic-Mediterranean arbitrage and import distribution.</p>
+            </div>
+
+            <h3><i class="fas fa-cube"></i> Clustering Coefficient & Network Transitivity</h3>
+            
+            <div class="analysis-grid">
+                <div class="analysis-item">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/Clustering_Distribution.png" alt="Clustering Distribution">
+                    <div class="analysis-text">
+                        <strong>Clustering Distribution: Local Connectivity Patterns</strong><br>
+                        Mean clustering coefficient: 0.7258 | Median: 0.7965<br>
+                        High local clustering indicates ports form tight regional clusters where neighbors are interconnected.
+                    </div>
+                </div>
+                <div class="analysis-item">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/Clustering_vs_Random.png" alt="Actual vs Random">
+                    <div class="analysis-text">
+                        <strong>Actual vs Random Network: 3.65x More Clustered</strong><br>
+                        Global clustering: 0.4506 (actual) vs 0.1234 (random)<br>
+                        Maritime network is NOT random - deliberate organization around regional hubs.
+                    </div>
+                </div>
+                <div class="analysis-item">
+                    <img src="praneeth_ncs_project/praneeth_og/visualizations/Clustering_vs_Degree.png" alt="Clustering vs Degree">
+                    <div class="analysis-text">
+                        <strong>Clustering vs Node Degree: Hub Behavior</strong><br>
+                        Hub ports (high degree) show moderate-to-low clustering<br>
+                        They bridge regions rather than concentrate within one cluster.
+                    </div>
+                </div>
+            </div>
+
+            <div class="findings-box">
+                <h4><i class="fas fa-star"></i> Small World Network Properties</h4>
+                <ul class="feature-list">
+                    <li><strong>High Local Clustering:</strong> Average 0.7258 (vs 0.123 random) = 5.88x more clustered</li>
+                    <li><strong>Short Global Paths:</strong> Average path length 1.88 hops, diameter only 3</li>
+                    <li><strong>1,669,296 Triangles:</strong> Massive redundancy within regional clusters</li>
+                    <li><strong>3.1% Bridge Ports:</strong> Only 25 ports with zero clustering - these are critical inter-cluster links</li>
+                    <li><strong>Geographic Efficiency:</strong> Ports cluster by region (Asia, Europe, Americas) with hubs bridging regions</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div id="part2" class="section">
+            <h2><i class="fas fa-chart-bar"></i> Part 2: Trade Flow & Network Resilience</h2>
+            
+            <h3>Overview</h3>
+            <p>Part 2 analyzes country-level trade flows (USD), network vulnerability, and critical infrastructure chokepoints.</p>
+
+            <h3>Global Trade Hierarchy</h3>
+            <div class="grid grid-2">
+                <div class="image-container">
+                    <img src="phase2/visualizations/top4_exporters.png" alt="Top Exporters">
+                    <div class="image-caption"><strong>Top 4 Global Exporters</strong></div>
+                </div>
+                <div class="image-container">
+                    <img src="phase2/visualizations/top4_importers.png" alt="Top Importers">
+                    <div class="image-caption"><strong>Top 4 Global Importers</strong></div>
+                </div>
+            </div>
+
+            <h3>Critical Trade Corridors</h3>
+            <div class="image-container">
+                <img src="phase2/visualizations/largest_edges.png" alt="Trade Edges">
+                <div class="image-caption"><strong>Top 20 Bilateral Trade Relationships</strong></div>
+            </div>
+
+            <h3>Network Resilience: Random vs Targeted Attacks</h3>
+            <p>We tested network robustness by simulating two failure scenarios: (1) random removal of nodes, and (2) targeted removal of high-centrality nodes. This reveals fundamental vulnerability patterns in critical infrastructure networks.</p>
+            
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="phase2/visualizations/network_robustness_comparison.png" alt="Robustness" style="max-height: 600px; object-fit: contain;">
+                    <div class="image-caption">
+                        <strong>Network Fragmentation: Random vs Targeted Node Removal</strong><br>
+                        <strong>Key Insight:</strong> The red line (targeted attacks on high-centrality nodes) diverges sharply from the blue line (random failures). Removal of just 10% of critical hub nations causes 40%+ network fragmentation, demonstrating severe vulnerability to strategic disruptions. Random node failures show gradual degradation, confirming the network's scale-free, hub-dependent architecture.
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="phase2/visualizations/network_robustness_targeted.png" alt="Targeted Attack" style="max-height: 600px; object-fit: contain;">
+                    <div class="image-caption">
+                        <strong>Targeted Attack Progression on Hub Nations</strong><br>
+                        Systematic removal of countries by trade importance reveals cascading failure patterns. The network maintains 80% connectivity until critical hubs (China, USA, Germany, Singapore) are removed, then rapid collapse occurs.
+                    </div>
+                </div>
+            </div>
+
+            <h3>Maritime Chokepoints: Critical Infrastructure Vulnerabilities</h3>
+            <p><strong>Methodology:</strong> We analyzed critical maritime chokepoints by identifying regional exporters and importers, then calculating trade flows that depend on each passage. Impact was quantified by summing trade flows of affected bilateral relationships and identifying the most vulnerable countries.</p>
+
+            <h4>1. Strait of Hormuz (Persian Gulf Gateway)</h4>
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="phase2/visualizations/hormuz_closure_impact.png" alt="Hormuz" style="max-height: 600px; object-fit: contain;">
+                    <div class="image-caption">
+                        <strong>Hormuz Strait Closure Impact</strong><br>
+                        <strong>Trade at Risk:</strong> $1.515 Trillion USD (10.3% of global maritime trade)<br>
+                        <strong>Critical Players:</strong> Saudi Arabia, UAE, Kuwait as major exporters; China, USA, India, Japan as top importers. Closure triggers immediate oil price spikes and global supply chain disruption.
+                    </div>
+                </div>
+            </div>
+
+            <h4>2. Strait of Malacca (Southeast Asian Hub)</h4>
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="phase2/visualizations/malacca_closure_impact.png" alt="Malacca" style="max-height: 600px; object-fit: contain;">
+                    <div class="image-caption">
+                        <strong>Malacca Strait Closure Impact</strong><br>
+                        <strong>Trade at Risk:</strong> $0.524 Trillion USD (3.6% of global maritime trade)<br>
+                        <strong>Key Dependency:</strong> World's busiest shipping lane connecting Southeast Asia to China, Japan, South Korea, and Taiwan. Closure disrupts 97% of trade for island nations like Brunei and Timor-Leste.
+                    </div>
+                </div>
+            </div>
+
+            <h4>3. Turkish Straits (Bosphorus & Dardanelles)</h4>
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="phase2/visualizations/turkish_straits_closure_impact.png" alt="Turkish Straits" style="max-height: 600px; object-fit: contain;">
+                    <div class="image-caption">
+                        <strong>Turkish Straits Closure Impact</strong><br>
+                        <strong>Trade at Risk:</strong> $180 Billion USD from Black Sea trade to Europe<br>
+                        <strong>Key Players:</strong> Russian Federation (exports 31.8% of total to Europe through straits); Netherlands (imports 48.8% from Black Sea), Italy (30.8%), Germany (18.6%). Closure blocks all Black Sea-Mediterranean trade access.
+                    </div>
+                </div>
+            </div>
+
+            <h3>Comparative Chokepoint Impact Summary</h3>
+            <div class="grid grid-1">
+                <div class="image-container">
+                    <img src="phase2/visualizations/chokepoint_impact_comparison.png" alt="Comparison" style="max-height: 600px; object-fit: contain;">
+                    <div class="image-caption">
+                        <strong>Global Chokepoint Comparison</strong><br>
+                        <strong>Total Trade at Risk:</strong> $2.219 Trillion USD from three major chokepoints (15.1% of global maritime trade)<br>
+                        <strong>Hierarchy of Risk:</strong> Hormuz (10.3%) dominates due to OPEC dependence; Malacca (3.6%) reflects manufacturing supply chain centralization; Turkish Straits ($180B) critical for Europe-Asia energy trade. All three are irreplaceable global infrastructure nodes.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="methodology" class="section">
+            <h2><i class="fas fa-microscope"></i> Methodology</h2>
+
+            <h3>Network Science Framework</h3>
+            <ul class="feature-list">
+                <li>Graph Theory: Nodes (ports/countries), weighted edges (trade)</li>
+                <li>Centrality Analysis: Betweenness, closeness, eigenvector</li>
+                <li>Spectral Community Detection: Weighted Laplacian bipartition</li>
+                <li>Degree Distribution: Power-law fitting with KS testing</li>
+                <li>Resilience Testing: Random and targeted node removal</li>
+            </ul>
+
+            <h3>Statistical Methods</h3>
+            <ul class="feature-list">
+                <li>Kolmogorov-Smirnov Test: Distribution model comparison</li>
+                <li>Maximum Likelihood: Power-law exponent estimation</li>
+                <li>Weighted Spectral Clustering: Normalized Laplacian decomposition</li>
+                <li>Modularity Optimization: Community structure validation</li>
+            </ul>
+        </div>
+
+        <div id="conclusions" class="section">
+            <h2><i class="fas fa-lightbulb"></i> Key Findings & Strategic Implications</h2>
+
+            <h3>Part 1: Network Structure & Connectivity</h3>
+            
+            <h4>Hub-and-Spoke Architecture Confirmed</h4>
+            <p>The maritime trade network exhibits a clear scale-free structure with power-law exponent γ = 3.16 (KS distance = 0.0775, best fit among all tested models). Only 15% of ports (144 elite ports) control 70%+ of network traffic. Chinese and Southeast Asian ports (Shanghai, Singapore, Ningbo, Pusan) dominate global connectivity, functioning as mega-hubs that concentrate intercontinental trade flows.</p>
+
+            <h4>Small World Properties with 5.88x Clustering</h4>
+            <p>The network shows <strong>5.88x higher local clustering than random networks</strong>, confirming that ports form tight geographic clusters. Average path length is only 1.88 hops with a diameter of 3. This creates efficient regional trade but leaves the network vulnerable to chokepoint disruptions - particularly the Strait of Malacca (3.6% of global maritime trade) and Strait of Hormuz (10.3% of global maritime trade).</p>
+
+            <h3>Strategic Implications & India's Geographic Advantage</h3>
+
+            <h4>The Three Critical Chokepoints</h4>
+            <p>Three maritime passages control a significant portion of global trade. Disruption at any of these points would cascade through the entire maritime network:</p>
+            <ul class="feature-list">
+                <li><strong>Strait of Hormuz:</strong> Controls oil trade via Persian Gulf. Major importers: China, USA, India, Japan.</li>
+                <li><strong>Strait of Malacca:</strong> Handles global maritime trade - the world's busiest shipping lane. Critical for East-Asia-Europe flows.</li>
+                <li><strong>Turkish Straits:</strong> Links Black Sea to Mediterranean, controlling Europe-Asia trade access. Critical for Russia and European imports.</li>
+            </ul>
+
+            <h4><i class="fas fa-globe"></i> India's Strategic Position in Global Maritime Trade</h4>
+            <p>India sits at the geographic crossroads of maritime trade between Europe, Asia, and Africa. The Indian Ocean connects three major trade corridors, and Indian ports provide strategic leverage:</p>
+            <ul class="feature-list">
+                <li><strong>Geographic Advantage:</strong> Indian ports can influence flows between East-West trade corridors and control access to the Indian Ocean.</li>
+                <li><strong>Naval Presence:</strong> India's Navy controls key Indian Ocean passages, allowing monitoring of strategic maritime flows.</li>
+                <li><strong>Port Infrastructure:</strong> Indian ports handle significant Indian Ocean traffic and can compete with regional alternatives.</li>
+                <li><strong>Trade Influence:</strong> By strengthening alliances with Indian Ocean Rim countries, India can influence regional trade patterns and develop competitive alternatives to existing chokepoints.</li>
+            </ul>
+
+            <h3>Implications for Global Supply Chains</h3>
+            <ul class="feature-list">
+                <li><strong>Hub Concentration Risk:</strong> Global trade is highly concentrated in a small number of mega-hubs. Shanghai alone handles 26+ million TEUs annually. Disruption at major hubs creates bottlenecks that secondary ports cannot quickly absorb.</li>
+                <li><strong>Geographic Redundancy Lacking:</strong> The scale-free structure shows limited alternative pathways. When Shanghai or Singapore experience congestion, alternative routes (Australia-India, or longer trans-Pacific paths) are significantly more expensive and time-consuming.</li>
+                <li><strong>Regional Specialization:</strong> Different communities specialize in different trade flows. Asian hubs concentrate intra-Asian commerce, while European ports handle Atlantic-Mediterranean flows. Cross-regional routing requires passing through narrow chokepoints.</li>
+                <li><strong>Infrastructure Investment Gap:</strong> Developing secondary hubs would increase network resilience but faces economic barriers. Mega-hubs benefit from agglomeration economies (consolidated warehousing, customs pre-clearance, IT infrastructure) difficult for new ports to replicate quickly.</li>
+                <li><strong>Geopolitical Vulnerability:</strong> Nations controlling critical passages (Singapore, Strait of Malacca, Suez Canal, Strait of Hormuz) have disproportionate influence over global commerce. This creates asymmetric power dynamics and vulnerability to political disruptions.</li>
+            </ul>
+
+            <h3>Network Resilience & Future Scenarios</h3>
+            <p><strong>Small World Trade-Off:</strong> The maritime network achieves efficiency (short average paths, high clustering) at the cost of resilience. While ports form tight regional clusters, the hierarchical structure concentrates critical functions at mega-hubs. A planned redundancy approach (developing alternative routes via secondary ports) could improve resilience but requires substantial capital investment.</p>
+            
+            <p><strong>Historical Disruption Examples:</strong> Recent events validate our network analysis. The 2011 Japanese tsunami demonstrated that Tokyo Bay port disruption impacted semiconductor supply chains globally for months. The Suez Canal blockage (Ever Given, 2021) disrupted global supply chains for weeks and cost the economy $9.6 billion daily. These disruptions occurred at single chokepoints - a simultaneous multi-point failure (e.g., Malacca + Hormuz blockade) would be catastrophic for global commerce.</p>
+
+            <h3>Strategic Recommendations</h3>
+            <ul class="feature-list">
+                <li><strong>For Policymakers:</strong> Develop redundant logistics pathways and invest in secondary port infrastructure to reduce dependence on mega-hubs. Support nearshoring strategies to reduce long-distance trade exposure.</li>
+                <li><strong>For Corporations:</strong> Implement supply chain diversification across multiple ports and regions. Maintain strategic inventory buffers for critical components to absorb 2-3 week disruptions.</li>
+                <li><strong>For Nations:</strong> Strengthen control over strategic maritime passages through naval presence, bilateral agreements, and infrastructure investment. India's geographic position offers unique leverage to influence global trade patterns.</li>
+                <li><strong>For Technology:</strong> Accelerate digital supply chain visibility tools to enable faster rerouting decisions. Develop alternative transportation modes (air, rail, pipeline) for time-sensitive cargo.</li>
+            </ul>
+
+            <h3>Why This Network Analysis Matters</h3>
+            <p>The maritime network's scale-free, hub-dependent architecture means modern global commerce is fundamentally vulnerable to disruptions at critical nodes. Our quantitative analysis identifies the specific ports (Shanghai, Singapore, Rotterdam, Antwerp) whose failure would propagate most severely across global networks. The 5.88x clustering indicates ports form tight regional groups - disruption at one major hub may cascade to secondary hubs in the same community, multiplicatively increasing impact.</p>
+            
+            <p>Understanding this network structure is essential for supply chain risk management, strategic infrastructure investment, and geopolitical strategy. India's geographic position in the Indian Ocean provides unique leverage to influence global trade patterns and develop alternatives to chokepoint-dependent routes. In an increasingly multipolar world, geographic control of maritime passages represents a key strategic asset comparable to historical control of land trade routes along the Silk Road.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>Global Maritime Trade Network Analysis</strong></p>
+            <p>Networks & Complex Systems Project</p>
+            <p>© 2026</p>
+        </div>
+    </footer>
+
+    <button id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            const backToTop = document.getElementById('backToTop');
+            if (window.pageYOffset > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+
+        document.getElementById('backToTop').addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
